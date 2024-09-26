@@ -1,12 +1,12 @@
-import { defineConfig } from "vitepress";
+import { defineConfig } from 'vitepress';
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "HTWK Quicklinks",
-  description: "Oft gebrauchte HTWK Links",
+  title: 'HTWK Quicklinks',
+  description: 'Oft gebrauchte HTWK Links',
   // base: '/htwk-quicklinks/',
   cleanUrls: true,
-  lang: "de-DE",
+  lang: 'de-DE',
   markdown: {
     image: {
       lazyLoading: true,
@@ -15,21 +15,17 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     docFooter: {
-      prev: "Vorherige Seite",
-      next: "Nächste Seite",
+      prev: 'Vorherige Seite',
+      next: 'Nächste Seite',
     },
     outline: {
       level: [2, 3], // NoSonar this says to include h2 and h3 headings in the TOC
-      label: "Auf dieser Seite",
+      label: 'Auf dieser Seite',
     },
-    darkModeSwitchLabel: "Aussehen",
-    lightModeSwitchTitle: "Zum hellen Modus wechseln",
-    darkModeSwitchTitle: "Zum dunklen Modus wechseln",
-    sidebarMenuLabel: "Menü",
-    returnToTopLabel: "Zurück zum Anfang",
-
-    search: {
-      provider: "local",
-    },
+    darkModeSwitchLabel: 'Aussehen',
+    lightModeSwitchTitle: 'Zum hellen Modus wechseln',
+    darkModeSwitchTitle: 'Zum dunklen Modus wechseln',
+    sidebarMenuLabel: 'Menü',
+    returnToTopLabel: 'Zurück zum Anfang',
   },
 });
