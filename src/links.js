@@ -1,0 +1,42 @@
+export const links = [
+  {
+    text: 'Website',
+    link: 'https://www.htwk-leipzig.de/',
+  },
+  {
+    text: 'GitLab',
+    link: 'https://gitlab.dit.htwk-leipzig.de/',
+  },
+  {
+    text: 'OPAL',
+    link: 'https://bildungsportal.sachsen.de/opal',
+  },
+  {
+    text: 'E-Mail',
+    link: 'https://groupware.htwk-leipzig.de/',
+  },
+  {
+    text: 'Studienportal',
+    link: 'https://studium.htwk-leipzig.de/',
+  },
+  {
+    text: 'IDM Services',
+    link: 'https://idm-service.htwk-leipzig.de/idmdash',
+  },
+  {
+    text: 'Mensa Speiseplan',
+    link: 'https://www.studentenwerk-leipzig.de/mensen-cafeterien/speiseplan/?location=118',
+  },
+  {
+    text: 'Lageplan',
+    link: 'https://www.htwk-leipzig.de/hochschule/standorte-lageplan',
+  },
+  {
+    text: 'Hochschulgruppen',
+    link: 'https://stura.htwk-leipzig.de/ueber-uns/hochschulgruppen',
+  },
+  {
+    text: 'Sport',
+    link: 'https://sport.htwk-leipzig.de/',
+  },
+];
