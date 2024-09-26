@@ -9,5 +9,5 @@ Linktree for all HTWK websites
 - [OPAL](https://shib1.rz.htwk-leipzig.de/idp/profile/SAML2/Redirect/SSO?execution=e1s2)
 - [E-Mail](https://groupware.htwk-leipzig.de)
 - [Studienportal](https://studium.htwk-leipzig.de)
-- [IDM Services](https://idm-service.htwk-leipzig.de)
+- [IDM Services](https://idm-service.htwk-leipzig.de/idmdash)
 - [Sport](https://sport.htwk-leipzig.de/)
