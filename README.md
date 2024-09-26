@@ -6,7 +6,7 @@ Linktree for all HTWK websites
 
 - [Website](https://www.htwk-leipzig.de/)
 - [GitLab](https://gitlab.dit.htwk-leipzig.de)
-- [OPAL](https://shib1.rz.htwk-leipzig.de/idp/profile/SAML2/Redirect/SSO?execution=e1s2)
+- [OPAL](https://bildungsportal.sachsen.de/opal)
 - [E-Mail](https://groupware.htwk-leipzig.de)
 - [Studienportal](https://studium.htwk-leipzig.de)
 - [IDM Services](https://idm-service.htwk-leipzig.de/idmdash)
