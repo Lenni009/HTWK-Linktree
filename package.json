@@ -1,0 +1,17 @@
+{
+  "name": "htwk-quicklinks",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vue-tsc && vitepress build",
+    "preview": "vitepress preview",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "vitepress": "^1.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.3",
+    "vue-tsc": "^2.1.6"
+  }
+}
