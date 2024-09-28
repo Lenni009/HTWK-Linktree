@@ -24,6 +24,10 @@ export const links = [
     link: 'https://idm-service.htwk-leipzig.de/idmdash',
   },
   {
+    text: 'Intranet',
+    link: 'https://www.htwk-leipzig.de/intern/an-abmelden',
+  },
+  {
     text: 'Mensa Speiseplan',
     link: 'https://www.studentenwerk-leipzig.de/mensen-cafeterien/speiseplan/?location=118',
   },

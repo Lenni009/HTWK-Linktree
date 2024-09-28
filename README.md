@@ -9,6 +9,7 @@ Linktree for all HTWK websites
 - [OPAL](https://bildungsportal.sachsen.de/opal)
 - [E-Mail](https://groupware.htwk-leipzig.de)
 - [Studienportal](https://studium.htwk-leipzig.de)
+- [Intranet](https://www.htwk-leipzig.de/intern/an-abmelden)
 - [IDM Services](https://idm-service.htwk-leipzig.de/idmdash)
 - [Mensa Speiseplan](https://www.studentenwerk-leipzig.de/mensen-cafeterien/speiseplan/?location=118)
 - [Lageplan](https://www.htwk-leipzig.de/hochschule/standorte-lageplan)
