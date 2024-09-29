@@ -21,12 +21,16 @@ export const de = defineConfig({
               link: '/groups',
             },
             {
-              text: 'Social Media',
-              link: '/social',
-            },
-            {
               text: 'Lageplan',
               link: '/location',
+            },
+            {
+              text: 'Mensa',
+              link: '/mensa',
+            },
+            {
+              text: 'Social Media',
+              link: '/social',
             },
           ],
         },
