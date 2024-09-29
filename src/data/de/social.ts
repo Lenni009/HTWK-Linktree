@@ -42,7 +42,7 @@ export const socialMedia: Website[] = [
     ],
   },
   {
-    header: 'Discord HUB',
+    header: 'Discord Bildungshub',
     body: `Zentraler Discord Hub mit allen HTWK bezogenen Discord Servern.
 
     Verifizierung erfolgt über die HTKW E-Mail Adresse.`,
