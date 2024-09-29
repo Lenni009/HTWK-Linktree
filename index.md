@@ -4,7 +4,7 @@ layout: home
 
 hero:
   name: HTWK Linktree
-  tagline: Links zu HTWK Apps und Websites
+  tagline: Links zu HTWK Apps und Webseiten
   actions:
     - theme: brand
       text: Allgemein
