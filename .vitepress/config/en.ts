@@ -16,6 +16,30 @@ export const en = defineConfig({
               text: 'General',
               link: '/',
             },
+            {
+              text: 'Location Plan',
+              link: '/location',
+            },
+            {
+              text: 'Canteen',
+              link: '/mensa',
+            },
+            {
+              text: 'Timetable',
+              link: '/schedule',
+            },
+            {
+              text: 'University Groups',
+              link: '/groups',
+            },
+            {
+              text: 'Software',
+              link: '/software',
+            },
+            {
+              text: 'Social Media',
+              link: '/social',
+            },
           ],
         },
         {
@@ -23,15 +47,26 @@ export const en = defineConfig({
           link: '/en/other/',
         },
       ],
-      '/en/other/': {
-        base: '/en/other',
-        items: [
-          {
-            text: 'Studies',
-            link: '/',
-          },
-        ],
-      },
+      '/en/other/': [
+        {
+          base: '/en/other',
+          items: [
+            {
+              text: 'Studies',
+              link: '/',
+            },
+          ],
+        },
+        {
+          base: '/en/other',
+          items: [
+            {
+              text: 'Computer Science',
+              link: '/cs',
+            },
+          ],
+        },
+      ],
     },
 
     nav: [
