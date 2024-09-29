@@ -1,0 +1,30 @@
+import type { Website } from '@/types/card';
+
+export const mensa: Website[] = [
+  {
+    header: 'Mensa Mate',
+    body: `App to see the menu of the canteen in the Lipsius building. It also offers a system to share your seat with others and has AI-generated images and nutritional data.
+
+    Developed by students.`,
+    links: [
+      {
+        text: 'GitHub',
+        link: 'https://github.com/LinusHe/MensaPWA',
+      },
+      {
+        text: 'Website',
+        link: 'https://mensa.heylinus.de/',
+      },
+    ],
+  },
+  {
+    header: 'Canteen Menu',
+    body: 'Official canteen menu by the Studentenwerk Leipzig.',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://www.studentenwerk-leipzig.de/en/mensas-cafeterias/mealplan/?location=118',
+      },
+    ],
+  },
+];
