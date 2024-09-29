@@ -57,15 +57,15 @@ export const de = defineConfig({
             },
           ],
         },
-        {
-          base: '/other',
-          items: [
-            {
-              text: 'Informatik',
-              link: '/cs',
-            },
-          ],
-        },
+        // {
+        //   base: '/other',
+        //   items: [
+        //     {
+        //       text: 'Informatik',
+        //       link: '/cs',
+        //     },
+        //   ],
+        // },
       ],
     },
     nav: [

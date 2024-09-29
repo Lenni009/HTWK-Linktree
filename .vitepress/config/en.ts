@@ -57,15 +57,15 @@ export const en = defineConfig({
             },
           ],
         },
-        {
-          base: '/en/other',
-          items: [
-            {
-              text: 'Computer Science',
-              link: '/cs',
-            },
-          ],
-        },
+        // {
+        //   base: '/en/other',
+        //   items: [
+        //     {
+        //       text: 'Computer Science',
+        //       link: '/cs',
+        //     },
+        //   ],
+        // },
       ],
     },
 
