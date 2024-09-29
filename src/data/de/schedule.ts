@@ -1,0 +1,40 @@
+import type { Website } from '@/types/card';
+
+export const schedule: Website[] = [
+  {
+    header: 'HTWKalender',
+    body: `App um individuelle Kalender zu erstellen und in andere Kalendersoftware importieren zu können.
+
+    Wird von Studierenden entwickelt.`,
+    links: [
+      {
+        text: 'GitLab',
+        link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/htwkalender',
+      },
+      {
+        text: 'Webseite',
+        link: 'https://cal.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    header: 'Seminargruppenplan',
+    body: 'Offizieller Seminargruppenplan der HTWK als Webansicht oder zum Ausdrucken.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://www.htwk-leipzig.de/studieren/im-studium/online-services/lehrveranstaltungsplan/seminargruppenplan',
+      },
+    ],
+  },
+  {
+    header: 'Akademischer Kalender',
+    body: 'Kalender mit Vorlesungszeiten, Vorlesungsfreien Zeiten, Prüfungswochen und anderen wichtigen Terminen für das Semester.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://www.htwk-leipzig.de/studieren/im-studium/akademischer-kalender',
+      },
+    ],
+  },
+];

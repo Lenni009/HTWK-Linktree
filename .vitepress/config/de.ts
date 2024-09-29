@@ -25,6 +25,10 @@ export const de = defineConfig({
               link: '/mensa',
             },
             {
+              text: 'Stundenplan',
+              link: '/schedule',
+            },
+            {
               text: 'Hochschulgruppen',
               link: '/groups',
             },
