@@ -1,11 +1,15 @@
-# Links
+---
+# https://vitepress.dev/reference/default-theme-home-page
+layout: home
 
-- [Website](https://www.htwk-leipzig.de/)
-- [GitLab](https://gitlab.dit.htwk-leipzig.de)
-- [OPAL](https://bildungsportal.sachsen.de/opal)
-- [E-Mail](https://groupware.htwk-leipzig.de)
-- [Studienportal](https://studium.htwk-leipzig.de)
-- [IDM Services](https://idm-service.htwk-leipzig.de/idmdash)
-- [Mensa Speiseplan](https://www.studentenwerk-leipzig.de/mensen-cafeterien/speiseplan/?location=118)
-- [Lageplan](https://www.htwk-leipzig.de/hochschule/standorte-lageplan)
-- [Sport](https://sport.htwk-leipzig.de/)
+hero:
+  name: HTWK Linktree
+  tagline: Links zu HTWK Apps und Websites
+  actions:
+    - theme: brand
+      text: Allgemein
+      link: /general/
+    - theme: alt
+      text: Spezielle Studiengänge
+      link: /other/
+---

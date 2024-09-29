@@ -1,0 +1,20 @@
+@use '@picocss/pico/scss/pico' with (
+  $parent-selector: '.pico'
+);
+
+:root {
+  --pico-color: inherit;
+  --pico-h3-color: inherit;
+  --pico-h2-color: inherit;
+  --pico-font-family: inherit;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

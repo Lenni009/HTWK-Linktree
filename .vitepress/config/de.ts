@@ -1,0 +1,63 @@
+import { defineConfig } from 'vitepress';
+import { sharedHead } from './head';
+
+// https://vitepress.dev/reference/site-config
+export const de = defineConfig({
+  lang: 'de',
+
+  head: sharedHead,
+  themeConfig: {
+    sidebar: {
+      '/general/': [
+        {
+          base: '/other',
+          items: [
+            {
+              text: 'Über mich',
+              link: '/',
+            },
+          ],
+        },
+        {
+          text: 'Andere',
+          link: '/other/',
+        },
+      ],
+      '/other/': {
+        base: '/other',
+        items: [
+          {
+            text: 'Projekte',
+            link: '/',
+          },
+        ],
+      },
+    },
+
+    nav: [
+      { text: 'Allgemein', link: '/general/', activeMatch: '/general/' },
+      { text: 'Spezielle Studiengänge', link: '/other/', activeMatch: '/other/' },
+    ],
+
+    footer: {
+      message: '<a href="imprint">Impressum</a> | <a href="privacy">Datenschutz</a>',
+    },
+
+    docFooter: {
+      prev: 'Vorherige Seite',
+      next: 'Nächste Seite',
+    },
+
+    outline: {
+      label: 'Auf dieser Seite',
+      level: 'deep',
+    },
+
+    langMenuLabel: 'Sprache ändern',
+    returnToTopLabel: 'Zurück nach oben',
+    sidebarMenuLabel: 'Menü',
+    darkModeSwitchLabel: 'Farbschema',
+    lightModeSwitchTitle: 'Zum hellen Modus wechseln',
+    darkModeSwitchTitle: 'Zum dunklen Modus wechseln',
+  },
+});

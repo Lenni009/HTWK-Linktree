@@ -21,3 +21,21 @@ Linktree for all HTWK websites
 - [Mensa App](https://mensa.heylinus.de)
 - [HTWKarte](https://map.htwk-leipzig.de)
 - [HTWKalender](https://cal.htwk-leipzig.de/)
+
+## Project Setup
+
+```sh
+npm install
+```
+
+### Compile and Hot-Reload for Development
+
+```sh
+npm run dev
+```
+
+### Type-Check, Compile and Minify for Production
+
+```sh
+npm run build
+```
