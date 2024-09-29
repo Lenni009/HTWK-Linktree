@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import Website from '../src/components/Website.vue';
-import { cs } from '../src/data/en/studies/cs';
+import Website from '../../src/components/Website.vue';
+import { cs } from '../../src/data/en/studies/cs';
 </script>
 
 # Computer Science
