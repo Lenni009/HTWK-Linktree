@@ -1,4 +1,6 @@
-export const links = [
+import type { Link } from './types/links';
+
+export const links: Link[] = [
   {
     text: 'Website',
     link: 'https://www.htwk-leipzig.de/',
@@ -61,7 +63,7 @@ export const links = [
   },
 ];
 
-export const studiApps = [
+export const studiApps: Link[] = [
   {
     text: 'Mensa App',
     link: 'https://mensa.heylinus.de',
