@@ -24,6 +24,10 @@ export const de = defineConfig({
               text: 'Social Media',
               link: '/social',
             },
+            {
+              text: 'Lageplan',
+              link: '/location',
+            },
           ],
         },
         {
