@@ -2,6 +2,7 @@
 import type { Card } from '../types/card';
 import PicoStyle from './PicoStyle.vue';
 import { ref, onMounted } from 'vue';
+import Star from './Star.vue';
 
 const props = defineProps<Card & { reverseHeaderOnMobile?: boolean }>();
 
@@ -30,7 +31,7 @@ onMounted(() => {
           >
             {{ header }}
           </component>
-          <slot name="meta"></slot>
+          <Star />
         </div>
         <p>
           <slot></slot>
@@ -66,8 +67,9 @@ onMounted(() => {
 
   .header-left {
     display: flex;
-    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
   }
 
   .heading {
