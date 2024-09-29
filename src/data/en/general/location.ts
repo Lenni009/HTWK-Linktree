@@ -1,0 +1,30 @@
+import type { Website } from '@/types/card';
+
+export const locations: Website[] = [
+  {
+    header: 'HTWKarte',
+    body: `Interactive map of the buildings and rooms of the southern university campus, including room data and contact information.
+
+    Developed by students.`,
+    links: [
+      {
+        text: 'GitHub',
+        link: 'https://github.com/BenediktBeigang/HTWKarte',
+      },
+      {
+        text: 'Website',
+        link: 'https://map.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    header: 'Location Plan',
+    body: 'List of all buildings of the HTWK in Leipzig.',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://www.htwk-leipzig.de/hochschule/standorte-lageplan',
+      },
+    ],
+  },
+];
