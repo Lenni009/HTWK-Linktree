@@ -18,9 +18,6 @@ export const shared = defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     outline: 'deep',
-    search: {
-      provider: 'local',
-    },
 
     socialLinks: [{ icon: 'discord', link: 'https://discord.gg/em8phdkMsz' }],
   },
