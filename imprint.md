@@ -1,6 +1,6 @@
 # Impressum
 
-## Verantwortlicher der Website
+## Verantwortlicher der Webseite
 
 Lennart Yaguboglu
 
