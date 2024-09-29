@@ -13,7 +13,7 @@ export const websites: Website[] = [
   },
   {
     header: 'OPAL',
-    body: 'Kursmaterialien.',
+    body: 'Vorlesungsorganisation und Kursmaterialien.',
     links: [
       {
         text: 'Webseite',
@@ -28,6 +28,16 @@ export const websites: Website[] = [
       {
         text: 'Webseite',
         link: 'https://groupware.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    header: 'Bibliothek',
+    body: 'Webseite der Hochschulbibliothek. Katalog, Raumbuchung, Medien-/Bilddatenbank.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://bibliothek.htwk-leipzig.de/',
       },
     ],
   },
