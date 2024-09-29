@@ -12,9 +12,9 @@ export const shared = defineConfig({
       lazyLoading: true,
     },
   },
-  // sitemap: {
-  //   hostname: 'https://htwk-linktree.pages.dev/',
-  // },
+  sitemap: {
+    hostname: 'https://htwk-linktree.pages.dev/',
+  },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     outline: 'deep',
