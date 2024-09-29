@@ -16,6 +16,14 @@ export const de = defineConfig({
               text: 'Allgemein',
               link: '/',
             },
+            {
+              text: 'Hochschulgruppen',
+              link: '/groups',
+            },
+            {
+              text: 'Social Media',
+              link: '/social',
+            },
           ],
         },
         {
