@@ -5,7 +5,7 @@ import { software } from '../src/data/de/general/software';
 
 # Software
 
-Studierende können Software kostenlos bekommen.
+Studierende können bestimmte Software kostenlos bekommen.
 
 <Website
   v-for="website in software"
