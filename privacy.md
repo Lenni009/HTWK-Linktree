@@ -6,7 +6,7 @@ Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zwe
 
 ### Nutzung der App
 
-Der HTWK Linktree erhebt oder speichert keine personenbezogenen Daten der Nutzenden. Die App bietet lediglich eine Liste an Links an. Alle Eingaben in die Suchleiste werden nur lokal verarbeitet und nicht gespeichert oder weitergeleitet.
+Der HTWK Linktree erhebt oder speichert keine personenbezogenen Daten der Nutzenden. Die App bietet lediglich eine Liste an Links an.
 
 ### Hosting
 
