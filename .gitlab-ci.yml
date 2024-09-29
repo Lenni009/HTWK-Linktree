@@ -1,17 +1,6 @@
-stages:          # List of stages for jobs, and their order of execution
-  - build
-  - deploy
-
-build-job:       # This job runs in the build stage, which runs first.
+build-job:
   image: node:lts
-  stage: build
   script:
     - npm ci
     - npm run build
-
-deploy-job:      # This job runs in the deploy stage.
-  image: node:lts
-  stage: deploy
-  environment: production
-  script:
     - npx wrangler pages deploy .vitepress/dist --project-name=htwk-linktree
