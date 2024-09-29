@@ -1,0 +1,76 @@
+import type { Website } from '@/types/card';
+
+export const websites: Website[] = [
+  {
+    header: 'HTWK Webseite',
+    body: 'Webseite der HTWK mit allen wichtigen Informationen und weiterführenden Links.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://www.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    header: 'OPAL',
+    body: 'Kursmaterialien.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://bildungsportal.sachsen.de/opal',
+      },
+    ],
+  },
+  {
+    header: 'Outlook',
+    body: 'E-Mail Web App zum Empfangen und Versenden von E-Mails mit der HTWK E-Mail Adresse.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://groupware.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    header: 'Studienportal',
+    body: 'Portal zum Abrufen der Studienbescheinigung (Immatrikulationsbescheinigung), sowie Links zu weiteren relevanten Seiten wie Leistungsübersicht oder Prüfungsabmeldung.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://studium.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    header: 'Identity Management',
+    body: `Portal zum Einsehen und Ändern der Nutzerdaten (z. B. Passwort). Die HTWK Card lässt sich auch hierüber sperren.
+
+    Bietet außerdem die Möglichkeit, Daten an Dritte zu übermitteln, um Zugriff auf deren Software zu erhalten (z. B. Microsoft / Adobe).`,
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://idm-service.htwk-leipzig.de/idmdash',
+      },
+    ],
+  },
+  {
+    header: 'Intranet',
+    body: 'Interne Hochschulinformationen, z. B. Aktuelles aus der Hochschule oder Formulare.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://www.htwk-leipzig.de/intern/an-abmelden',
+      },
+    ],
+  },
+  {
+    header: 'QIS',
+    body: 'Leistungsübersicht, Studienerfolgsmonitor und Prüfungsabmeldung.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://qisserver.htwk-leipzig.de/qisserver',
+      },
+    ],
+  },
+];
