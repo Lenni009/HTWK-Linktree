@@ -4,5 +4,4 @@ Diese Webseite wurde von einem Medieninformatik Bachelor Studenten entwickelt. F
 
 ## Studiengänge
 
-- (*-)[Informatik](./cs)
-
+- (\*-)[Informatik](./cs)
