@@ -8,7 +8,8 @@ export const sharedHead: HeadConfig[] = [
     'meta',
     {
       name: 'keywords',
-      content: 'HTWK, Hochschule für Technik Wirtschaft und Kultur Leipzig, HTWK Leipzig, Leipzig',
+      content:
+        'HTWK, Hochschule für Technik Wirtschaft und Kultur Leipzig, HTWK Leipzig, Leipzig, Links, HTWK Links, HTWK Linktree, Linktree, Quicklinks, HTWK Quicklinks',
     },
   ],
 ];
