@@ -83,4 +83,14 @@ export const websites: Website[] = [
       },
     ],
   },
+  {
+    header: 'WLAN',
+    body: 'Anleitung zum Verbinden mit dem HTWK WLAN Netzwerk.',
+    links: [
+      {
+        text: 'Anleitung',
+        link: 'https://itsz.htwk-leipzig.de/dienste/wlan',
+      },
+    ],
+  },
 ];

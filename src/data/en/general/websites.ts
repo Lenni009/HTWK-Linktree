@@ -83,4 +83,14 @@ export const websites: Website[] = [
       },
     ],
   },
+  {
+    header: 'Wi-Fi',
+    body: 'Guide for connecting to the university wi-fi network.',
+    links: [
+      {
+        text: 'Guide',
+        link: 'https://itsz.htwk-leipzig.de/dienste/wlan',
+      },
+    ],
+  },
 ];
