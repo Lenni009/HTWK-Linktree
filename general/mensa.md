@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Website from '../src/components/Website.vue';
-import { mensa } from '../src/data/de/mensa';
+import { mensa } from '../src/data/de/general/mensa';
 </script>
 
 # Mensa

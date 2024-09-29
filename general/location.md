@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Website from '../src/components/Website.vue';
-import { locations } from '../src/data/de/location';
+import { locations } from '../src/data/de/general/location';
 </script>
 
 # Lageplan

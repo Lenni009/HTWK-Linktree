@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Website from '../src/components/Website.vue';
-import { schedule } from '../src/data/de/schedule';
+import { schedule } from '../src/data/de/general/schedule';
 </script>
 
 # Stundenplan
