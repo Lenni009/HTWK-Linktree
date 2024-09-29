@@ -47,17 +47,27 @@ export const de = defineConfig({
           link: '/other/',
         },
       ],
-      '/other/': {
-        base: '/other',
-        items: [
-          {
-            text: 'Studiengänge',
-            link: '/',
-          },
-        ],
-      },
+      '/other/': [
+        {
+          base: '/other',
+          items: [
+            {
+              text: 'Studiengänge',
+              link: '/',
+            },
+          ],
+        },
+        {
+          base: '/other',
+          items: [
+            {
+              text: 'Informatik',
+              link: '/cs',
+            },
+          ],
+        },
+      ],
     },
-
     nav: [
       { text: 'Allgemein', link: '/general/', activeMatch: '/general/' },
       { text: 'Spezielle Studiengänge', link: '/other/', activeMatch: '/other/' },
