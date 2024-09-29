@@ -7,7 +7,7 @@ import { websites } from '../src/data/de/general/websites';
 
 Webseiten, die für alle Studierenden der HTWK Leipzig relevant sind.
 
-Sofern nicht anders angegeben erfolgt der Login mit dem HTWK Kürzel und dem HTWK Passwort.
+Der Login erfolgt mit dem HTWK Kürzel und dem HTWK Passwort.
 
 <Website
   v-for="website in websites"
