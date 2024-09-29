@@ -3,4 +3,4 @@ build-job:
   script:
     - npm ci
     - npm run build
-    - npx wrangler pages deploy .vitepress/dist --project-name=htwk-linktree
+    - npx wrangler pages deploy .vitepress/dist --project-name=htwk-linktree --branch=main
