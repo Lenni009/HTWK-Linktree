@@ -2,9 +2,9 @@
 
 ## Postanschrift:
 
-Lennart Yaguboglu
-Schmiedstraße 20
-06112 Halle (Saale)
+Lennart Yaguboglu<br>
+Schmiedstraße 20<br>
+06112 Halle (Saale)<br>
 Deutschland
 
 ## Verantwortlicher der Webseite
