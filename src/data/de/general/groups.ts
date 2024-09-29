@@ -17,7 +17,7 @@ export const groups: Website[] = [
   },
   {
     header: 'Hochschulgruppen',
-    body: 'Gruppen zu verschiedenen Themen und Interessensgebieten.',
+    body: 'Gruppen zu verschiedenen Themen und Interessengebieten.',
     links: [
       {
         text: 'Webseite',
