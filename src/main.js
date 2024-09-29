@@ -1,7 +1,12 @@
-import { links } from './links.js';
+import { links, studiApps } from './links.js';
 
-const wrapperElement = document.getElementById('links');
+const linkWrapperElement = document.getElementById('links');
+const appWrapperElement = document.getElementById('apps');
 
-const linkHtml = links.map((linkObj) => `<li><a href="${linkObj.link}">${linkObj.text}</a></li>`);
+const generateLink = (linkObj) => `<li><a href="${linkObj.link}">${linkObj.text}</a></li>`;
 
-wrapperElement.innerHTML = linkHtml.join('');
+const linkHtml = links.map(generateLink);
+const appsHtml = studiApps.map(generateLink);
+
+linkWrapperElement.innerHTML = linkHtml.join('');
+appWrapperElement.innerHTML = appsHtml.join('');

@@ -44,3 +44,18 @@ export const links = [
     link: 'https://sport.htwk-leipzig.de/',
   },
 ];
+
+export const studiApps = [
+  {
+    text: 'Mensa App',
+    link: 'https://mensa.heylinus.de',
+  },
+  {
+    text: 'HTWKarte',
+    link: 'https://map.htwk-leipzig.de',
+  },
+  {
+    text: 'HTWKalender',
+    link: 'https://cal.htwk-leipzig.de',
+  },
+];
