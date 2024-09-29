@@ -14,6 +14,7 @@ Linktree for all HTWK websites
 - [Mensa Speiseplan](https://www.studentenwerk-leipzig.de/mensen-cafeterien/speiseplan/?location=118)
 - [Lageplan](https://www.htwk-leipzig.de/hochschule/standorte-lageplan)
 - [Sport](https://sport.htwk-leipzig.de/)
+- [Discord HUB](https://discord.gg/em8phdkMsz)
 
 ## HTWK Studi Apps
 

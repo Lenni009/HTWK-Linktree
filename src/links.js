@@ -43,6 +43,10 @@ export const links = [
     text: 'Sport',
     link: 'https://sport.htwk-leipzig.de/',
   },
+  {
+    text: 'Discord HUB',
+    link: 'https://discord.gg/em8phdkMsz',
+  },
 ];
 
 export const studiApps = [
