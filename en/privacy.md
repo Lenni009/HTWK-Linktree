@@ -6,7 +6,7 @@ This privacy policy informs you about the type, scope and purpose of the collect
 
 ### Nutzung der App
 
-The HTWK Linktree does not collect or save personal user data. The app only offers a list of links. All inputs in the search field are only processed locally and are not saved or sent elsewhere.
+The HTWK Linktree does not collect or save personal user data. The app only offers a list of links.
 
 ### Hosting
 
