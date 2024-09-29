@@ -1,6 +1,6 @@
 # Impressum
 
-## Postanschrift:
+## Postanschrift
 
 Lennart Yaguboglu<br>
 Schmiedstraße 20<br>

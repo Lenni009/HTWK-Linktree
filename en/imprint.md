@@ -1,6 +1,6 @@
 # Imprint
 
-## Postal Address:
+## Postal Address
 
 Lennart Yaguboglu<br>
 Schmiedstraße 20<br>
