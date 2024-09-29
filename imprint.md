@@ -1,5 +1,12 @@
 # Impressum
 
+## Postanschrift:
+
+Lennart Yaguboglu
+Schmiedstraße 20
+06112 Halle (Saale)
+Deutschland
+
 ## Verantwortlicher der Webseite
 
 Lennart Yaguboglu

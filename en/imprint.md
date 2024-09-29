@@ -1,5 +1,12 @@
 # Imprint
 
+## Postal Address:
+
+Lennart Yaguboglu
+Schmiedstraße 20
+06112 Halle (Saale)
+Germany
+
 ## Responsible Person for the Website
 
 Lennart Yaguboglu
