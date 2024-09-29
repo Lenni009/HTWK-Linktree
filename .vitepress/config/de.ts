@@ -17,16 +17,16 @@ export const de = defineConfig({
               link: '/',
             },
             {
-              text: 'Hochschulgruppen',
-              link: '/groups',
-            },
-            {
               text: 'Lageplan',
               link: '/location',
             },
             {
               text: 'Mensa',
               link: '/mensa',
+            },
+            {
+              text: 'Hochschulgruppen',
+              link: '/groups',
             },
             {
               text: 'Social Media',

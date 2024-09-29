@@ -52,6 +52,16 @@ export const websites: Website[] = [
     ],
   },
   {
+    header: 'QIS',
+    body: 'Leistungsübersicht, Studienerfolgsmonitor und Prüfungsabmeldung.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://qisserver.htwk-leipzig.de/qisserver',
+      },
+    ],
+  },
+  {
     header: 'Identity Management',
     body: `Portal zum Einsehen und Ändern der Nutzerdaten (z. B. Passwort). Die HTWK Card lässt sich auch hierüber sperren.
 
@@ -70,16 +80,6 @@ export const websites: Website[] = [
       {
         text: 'Webseite',
         link: 'https://www.htwk-leipzig.de/intern/an-abmelden',
-      },
-    ],
-  },
-  {
-    header: 'QIS',
-    body: 'Leistungsübersicht, Studienerfolgsmonitor und Prüfungsabmeldung.',
-    links: [
-      {
-        text: 'Webseite',
-        link: 'https://qisserver.htwk-leipzig.de/qisserver',
       },
     ],
   },
