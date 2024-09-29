@@ -11,3 +11,5 @@ Lennart Yaguboglu
 ## Haftungsausschluss
 
 Die Inhalte des HTWK Linktrees wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte wird jedoch keine Gewähr übernommen.
+
+Wenn du den Inhalt dieser Website verbessern willst, kannst du eine Merge Request auf GitLab erstellen oder das Formular [HTWK Linktree neue Seite](https://forms.gle/YP2f5McjCNdSzZED6) ausfüllen.
