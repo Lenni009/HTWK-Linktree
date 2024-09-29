@@ -13,7 +13,7 @@ export const en = defineConfig({
           base: '/en/general',
           items: [
             {
-              text: 'About me',
+              text: 'General',
               link: '/',
             },
           ],
@@ -27,7 +27,7 @@ export const en = defineConfig({
         base: '/en/other',
         items: [
           {
-            text: 'Projects',
+            text: 'Studies',
             link: '/',
           },
         ],
@@ -40,7 +40,7 @@ export const en = defineConfig({
     ],
 
     footer: {
-      message: '<a href="imprint">Imprint</a> | <a href="privacy">Privacy</a>',
+      message: '<a href="/en/imprint">Imprint</a> | <a href="/en/privacy">Privacy</a>',
     },
   },
 });

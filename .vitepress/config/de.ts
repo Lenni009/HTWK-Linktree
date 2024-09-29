@@ -10,10 +10,10 @@ export const de = defineConfig({
     sidebar: {
       '/general/': [
         {
-          base: '/other',
+          base: '/general',
           items: [
             {
-              text: 'Über mich',
+              text: 'Allgemein',
               link: '/',
             },
           ],
@@ -27,7 +27,7 @@ export const de = defineConfig({
         base: '/other',
         items: [
           {
-            text: 'Projekte',
+            text: 'Studiengänge',
             link: '/',
           },
         ],
@@ -40,7 +40,7 @@ export const de = defineConfig({
     ],
 
     footer: {
-      message: '<a href="imprint">Impressum</a> | <a href="privacy">Datenschutz</a>',
+      message: '<a href="/imprint">Impressum</a> | <a href="/privacy">Datenschutz</a>',
     },
 
     docFooter: {
