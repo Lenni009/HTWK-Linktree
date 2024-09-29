@@ -28,6 +28,18 @@ export const links = [
     link: 'https://www.htwk-leipzig.de/intern/an-abmelden',
   },
   {
+    text: 'Bibliothek',
+    link: 'https://bibliothek.htwk-leipzig.de/',
+  },
+  {
+    text: 'Prüfungen / Noten Übersicht',
+    link: 'https://qisserver.htwk-leipzig.de/qisserver',
+  },
+  {
+    text: 'Autotool (Aufgaben)',
+    link: 'https://autotool.imn.htwk-leipzig.de/new',
+  },
+  {
     text: 'Mensa Speiseplan',
     link: 'https://www.studentenwerk-leipzig.de/mensen-cafeterien/speiseplan/?location=118',
   },
