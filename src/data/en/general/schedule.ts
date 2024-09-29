@@ -1,0 +1,40 @@
+import type { Website } from '@/types/card';
+
+export const schedule: Website[] = [
+  {
+    header: 'HTWKalender',
+    body: `App to create individual calendars and import them into other calendar software.
+
+    Developed by students.`,
+    links: [
+      {
+        text: 'GitLab',
+        link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/htwkalender',
+      },
+      {
+        text: 'Website',
+        link: 'https://cal.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    header: 'Seminar Group Plan',
+    body: 'Official timetable of the HTWK available on the web oder for printing.',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://www.htwk-leipzig.de/studieren/im-studium/online-services/lehrveranstaltungsplan/seminargruppenplan',
+      },
+    ],
+  },
+  {
+    header: 'Academic Calendar',
+    body: 'Calendar with lecture periods, lecture-free periods, exam weeks and other important dates for the semester.',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://www.htwk-leipzig.de/studieren/im-studium/akademischer-kalender',
+      },
+    ],
+  },
+];
