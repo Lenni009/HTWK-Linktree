@@ -33,6 +33,10 @@ export const de = defineConfig({
               link: '/groups',
             },
             {
+              text: 'Software',
+              link: '/software',
+            },
+            {
               text: 'Social Media',
               link: '/social',
             },
