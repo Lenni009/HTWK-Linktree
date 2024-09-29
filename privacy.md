@@ -22,4 +22,5 @@ Diese App wird von Cloudflare gehostet. Cloudflare verarbeitet bestimmte technis
 - gemäß Art. 77 DSGVO sich bei einer Aufsichtsbehörde zu beschweren.
 
 ### Änderungen dieser Datenschutzrichtlinie
+
 Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen des HTWK Linktrees in der Datenschutzerklärung umzusetzen. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung.

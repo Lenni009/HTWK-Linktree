@@ -12,10 +12,7 @@ defineProps<Website>();
   >
     <template v-for="(item, index) in links">
       <template v-if="index"> | </template>
-      <a
-        :href="item.link"
-        >{{ item.text }}</a
-      >
+      <a :href="item.link">{{ item.text }}</a>
     </template>
   </Card>
 </template>
