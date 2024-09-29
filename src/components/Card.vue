@@ -36,13 +36,11 @@ onMounted(() => {
           <slot></slot>
         </p>
       </header>
-      <Transition>
-        <div class="project-desc-wrapper">
-          <p class="project-desc">
-            {{ body }}
-          </p>
-        </div>
-      </Transition>
+      <div class="project-desc-wrapper">
+        <p class="project-desc">
+          {{ body }}
+        </p>
+      </div>
     </article>
   </PicoStyle>
 </template>
@@ -53,8 +51,6 @@ onMounted(() => {
 
   .project-desc {
     white-space: pre-line;
-    min-height: 0;
-    margin: 0;
   }
 }
 
