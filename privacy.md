@@ -1,0 +1,25 @@
+# Datenschutzerklärung
+
+Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten des HTWK Linktrees. Die App wird als privates Projekt betrieben und speichert oder verarbeitet keine Nutzerdaten. Das Hosting erfolgt über Cloudflare.
+
+## Erhebung und Speicherung personenbezogener Daten sowie Art und Zweck von deren Verwendung
+
+### Nutzung der App
+
+Der HTWK Linktree erhebt oder speichert keine personenbezogenen Daten der Nutzenden. Die App bietet lediglich eine Liste an Links an. Alle Eingaben in die Suchleiste werden nur lokal verarbeitet und nicht gespeichert oder weitergeleitet.
+
+### Hosting
+
+Diese App wird von Cloudflare gehostet. Cloudflare verarbeitet bestimmte technische Daten (z.B. IP-Adressen) zur Bereitstellung und Absicherung der App. Weitere Informationen finden Sie in der [Datenschutzrichtlinie](https://www.cloudflare.com/de-de/trust-hub/gdpr/) von Cloudflare.
+
+### Ihre Rechte
+
+- Sie haben das Recht: gemäß Art. 15 DSGVO Auskunft über Ihre von uns verarbeiteten personenbezogenen Daten zu verlangen.
+- gemäß Art. 16 DSGVO unverzüglich die Berichtigung unrichtiger oder Vervollständigung Ihrer bei uns gespeicherten personenbezogenen Daten zu verlangen.
+- gemäß Art. 17 DSGVO die Löschung Ihrer bei uns gespeicherten personenbezogenen Daten zu verlangen.
+- gemäß Art. 18 DSGVO die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
+- gemäß Art. 20 DSGVO Ihre personenbezogenen Daten, die Sie uns bereitgestellt haben, in einem strukturierten, gängigen und maschinenlesebaren Format zu erhalten oder die Übermittlung an einen anderen Verantwortlichen zu verlangen.
+- gemäß Art. 77 DSGVO sich bei einer Aufsichtsbehörde zu beschweren.
+
+### Änderungen dieser Datenschutzrichtlinie
+Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen des HTWK Linktrees in der Datenschutzerklärung umzusetzen. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung.
