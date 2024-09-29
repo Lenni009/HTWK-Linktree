@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Website from '../../src/components/Website.vue';
-import { mensa } from '../../src/data/de/general/mensa';
+import { mensa } from '../../src/data/en/general/mensa';
 </script>
 
 # Canteen

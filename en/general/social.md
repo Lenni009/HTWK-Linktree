@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Website from '../../src/components/Website.vue';
-import { socialMedia } from '../../src/data/de/general/social';
+import { socialMedia } from '../../src/data/en/general/social';
 </script>
 
 # Social Media

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Website from '../../src/components/Website.vue';
-import { groups } from '../../src/data/de/general/groups';
+import { groups } from '../../src/data/en/general/groups';
 </script>
 
 # University Groups

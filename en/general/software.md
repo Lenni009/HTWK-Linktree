@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Website from '../../src/components/Website.vue';
-import { software } from '../../src/data/de/general/software';
+import { software } from '../../src/data/en/general/software';
 </script>
 
 # Software
