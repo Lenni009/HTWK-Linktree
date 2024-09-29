@@ -11,8 +11,8 @@ hero:
   actions:
     - theme: brand
       text: General
-      link: /general/
+      link: /en/general/
     - theme: alt
       text: Specific Studies
-      link: /other/
+      link: /en/other/
 ---
