@@ -6,7 +6,7 @@ hero:
   name: HTWK Linktree
   tagline: Links zu HTWK Apps und Webseiten
   image:
-    src: /linktree_icon.png
+    src: /linktree_icon.webp
     alt: HTWK Linktree
   actions:
     - theme: brand
