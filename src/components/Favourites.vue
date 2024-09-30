@@ -34,9 +34,26 @@ function mapData(dataset: unknown): Website[] {
 }
 
 const favouriteObjects = computed(() => mapData(usedDataSet.value));
+
+interface LocalisationObj {
+  yourFavourites: string;
+  noFavourites: string;
+}
+
+const localisation: Record<string, LocalisationObj> = {
+  de: {
+    yourFavourites: 'Deine ausgewählten Favoriten:',
+    noFavourites: 'Noch keine Links als Favorit markiert.',
+  },
+  en: {
+    yourFavourites: 'Your selected favourites:',
+    noFavourites: 'No links marked as favourite yet.',
+  },
+};
 </script>
 
 <template>
-  <!--TODO: Add placeholder text if no favourites are present-->
+  <p v-if="favouriteObjects.length">{{ localisation[lang].yourFavourites }}</p>
+  <p v-else>{{ localisation[lang].noFavourites }}</p>
   <CardList :sites="favouriteObjects" />
 </template>

@@ -4,6 +4,4 @@ import Favourites from '/src/components/Favourites.vue';
 
 # Favoriten
 
-Deine ausgewählten Favoriten:
-
 <Favourites />
