@@ -2,6 +2,7 @@ import type { Website } from '@/types/card';
 
 export const groups: Website[] = [
   {
+    id: 'sports',
     header: 'Sport',
     body: `Sportangebot der HTWK Leipzig sowie der Uni Leipzig. Sportangebote finden nicht zwingend auf dem HTWK Campus statt.
 
@@ -16,6 +17,7 @@ export const groups: Website[] = [
     ],
   },
   {
+    id: 'unigroups',
     header: 'Hochschulgruppen',
     body: 'Gruppen zu verschiedenen Themen und Interessengebieten.',
     links: [

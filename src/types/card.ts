@@ -1,6 +1,7 @@
 export interface Card {
   header: string;
   body: string;
+  id: string;
 }
 
 interface Link {

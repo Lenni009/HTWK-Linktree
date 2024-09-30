@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Website from '../src/components/Website.vue';
+import CardList from '../src/components/CardList.vue';
 import { mobileApps } from '../src/data/de/general/mobile';
 </script>
 
@@ -7,9 +7,4 @@ import { mobileApps } from '../src/data/de/general/mobile';
 
 Apps für Smartphone und Tablet.
 
-<Website
-  v-for="app in mobileApps"
-  :body="app.body"
-  :header="app.header"
-  :links="app.links"
-/>
+<CardList :sites="mobileApps" />

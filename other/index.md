@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Website from '../src/components/Website.vue';
+import CardList from '../src/components/CardList.vue';
 import { cs } from '../src/data/de/studies/cs';
 </script>
 
@@ -15,9 +15,4 @@ Diese Webseite wurde von einem Erstsemester Medieninformatik Bachelor Studenten 
 
 Diese Seiten gelten auch für andere Informatikstudiengänge, z. B. Medieninformatik.
 
-<Website
-  v-for="website in cs"
-  :body="website.body"
-  :header="website.header"
-  :links="website.links"
-/>
+<CardList :sites="cs" />

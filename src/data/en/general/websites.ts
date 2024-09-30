@@ -2,6 +2,7 @@ import type { Website } from '@/types/card';
 
 export const websites: Website[] = [
   {
+    id: 'htwkweb',
     header: 'HTWK Website',
     body: 'Website of the HTWK with all important information and further Links.',
     links: [
@@ -12,6 +13,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'opal',
     header: 'OPAL',
     body: 'Lecture organisation and course materials.',
     links: [
@@ -22,6 +24,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'outlook',
     header: 'Outlook',
     body: 'E-Mail web app for receiving and sending e-mails from the HTWK e-mail address.',
     links: [
@@ -32,6 +35,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'library',
     header: 'Library',
     body: "Website of the university's library. Catalogue, room booking, media and image database.",
     links: [
@@ -42,6 +46,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'studyportal',
     header: 'Student portal',
     body: 'Portal for accessing your certificate of matriculation, as well as links to other relevant sites like performance overview or exam deregistration.',
     links: [
@@ -52,6 +57,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'qis',
     header: 'QIS',
     body: 'Performance overview, study success monitor and exam deregistration.',
     links: [
@@ -62,6 +68,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'idm',
     header: 'Identity Management',
     body: `Portal for viewing and changing your user data (i. e. password). The HTWK Card can also be locked here.
 
@@ -74,6 +81,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'intranet',
     header: 'Intranet',
     body: 'Internal university information, for example news from the university or forms.',
     links: [
@@ -84,6 +92,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'wifi',
     header: 'Wi-Fi',
     body: 'Guide for connecting to the university wi-fi network.',
     links: [

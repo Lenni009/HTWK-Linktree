@@ -9,6 +9,7 @@ defineProps<Website>();
   <Card
     :body
     :header
+    :id
   >
     <template v-for="(item, index) in links">
       <template v-if="index"> | </template>

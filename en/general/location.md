@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Website from '../../src/components/Website.vue';
+import CardList from '../../src/components/CardList.vue';
 import { locations } from '../../src/data/en/general/location';
 </script>
 
@@ -7,9 +7,4 @@ import { locations } from '../../src/data/en/general/location';
 
 What is where?
 
-<Website
-  v-for="location in locations"
-  :body="location.body"
-  :header="location.header"
-  :links="location.links"
-/>
+<CardList :sites="locations" />

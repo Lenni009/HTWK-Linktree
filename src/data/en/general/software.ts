@@ -2,6 +2,7 @@ import type { Website } from '@/types/card';
 
 export const software: Website[] = [
   {
+    id: 'office',
     header: 'Microsoft Office',
     body: `Students can use the MS Office suite for free on up to five PCs.
 

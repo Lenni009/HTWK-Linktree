@@ -31,7 +31,7 @@ onMounted(() => {
           >
             {{ header }}
           </component>
-          <Star />
+          <Star :id />
         </div>
         <p>
           <slot></slot>

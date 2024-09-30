@@ -1,14 +1,28 @@
 <script setup lang="ts">
-import { useElementHover } from '@vueuse/core';
+import { useElementHover, useLocalStorage } from '@vueuse/core';
 import { useData } from 'vitepress';
-import { ref, computed } from 'vue';
+import { ref, computed, watch } from 'vue';
 
 interface LanguageOption {
   add: string;
   remove: string;
 }
 
-const model = defineModel<boolean>();
+const props = defineProps<{
+  id: string;
+}>();
+
+const state = useLocalStorage<string[]>('favourites', []);
+
+const isFavourite = ref(state.value.includes(props.id));
+
+watch(isFavourite, (newVal) => {
+  if (newVal) {
+    state.value.push(props.id);
+  } else {
+    state.value = state.value.filter((item) => item !== props.id);
+  }
+});
 
 const hoverElement = ref<HTMLButtonElement | null>(null);
 
@@ -28,14 +42,14 @@ const languageOptions: Record<string, LanguageOption> = {
 };
 
 const svgType = computed(() => {
-  if (model.value) return 'filled';
+  if (isFavourite.value) return 'filled';
   if (isHovered.value) return 'yellow';
   if (isDark.value) return 'white';
   return 'black';
 });
 
 const title = computed(() => {
-  if (model.value) return languageOptions[lang.value].remove;
+  if (isFavourite.value) return languageOptions[lang.value].remove;
   return languageOptions[lang.value].add;
 });
 </script>
@@ -46,7 +60,7 @@ const title = computed(() => {
     class="star-wrapper"
     ref="hoverElement"
     type="button"
-    @click="model = !model"
+    @click="isFavourite = !isFavourite"
   >
     <img
       :alt="title"

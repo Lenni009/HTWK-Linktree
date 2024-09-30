@@ -2,6 +2,7 @@ import type { Website } from '@/types/card';
 
 export const cs: Website[] = [
   {
+    id: 'gitlab',
     header: 'GitLab',
     body: 'Online hosting for Git repos for collaboration and version control.',
     links: [
@@ -12,6 +13,7 @@ export const cs: Website[] = [
     ],
   },
   {
+    id: 'autotool',
     header: 'Autotool',
     body: 'Course assignments.',
     links: [

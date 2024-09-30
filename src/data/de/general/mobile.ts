@@ -2,6 +2,7 @@ import type { Website } from '@/types/card';
 
 export const mobileApps: Website[] = [
   {
+    id: 'htwkapp',
     header: 'HTWK Leipzig',
     body: 'Offizielle App der HTWK. Sie beinhaltet eine Personen- und Raumsuche, Neuigkeiten, den Mensa Speiseplan sowie diverse Services wie den Stundenplan, OPAL oder die Bibliothek.',
     links: [
@@ -16,6 +17,7 @@ export const mobileApps: Website[] = [
     ],
   },
   {
+    id: 'hozapp',
     header: 'HOZ - HTWK Hochschulsport',
     body: 'Hochschulsport App der HTWK. Hier findest du Neuigkeiten aus den Bereichen Sport, Bildung und Gesundheit, sowie Touren durch die Stadt.',
     links: [

@@ -2,6 +2,7 @@ import type { Website } from '@/types/card';
 
 export const mensa: Website[] = [
   {
+    id: 'mensamate',
     header: 'Mensa Mate',
     body: `App to see the menu of the canteen in the Lipsius building. It also offers a system to share your seat with others and has AI-generated images and nutritional data.
 
@@ -18,6 +19,7 @@ export const mensa: Website[] = [
     ],
   },
   {
+    id: 'canteen',
     header: 'Canteen Menu',
     body: 'Official canteen menu by the Studentenwerk Leipzig.',
     links: [
