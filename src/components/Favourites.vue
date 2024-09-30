@@ -37,5 +37,6 @@ const favouriteObjects = computed(() => mapData(usedDataSet.value));
 </script>
 
 <template>
+  <!--TODO: Add placeholder text if no favourites are present-->
   <CardList :sites="favouriteObjects" />
 </template>
