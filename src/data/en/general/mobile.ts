@@ -1,0 +1,32 @@
+import type { Website } from '@/types/card';
+
+export const mobileApps: Website[] = [
+  {
+    header: 'HTWK Leipzig',
+    body: 'Official HTWK app. Contains a person and room search, news, the canteen menu, as well as multiple services like the timetable, OPAL and the library.',
+    links: [
+      {
+        text: 'Android',
+        link: 'https://play.google.com/store/apps/details?id=de.leipzig.htwk.app',
+      },
+      {
+        text: 'iOS',
+        link: 'https://apps.apple.com/us/app/htwk-leipzig/id1583718893',
+      },
+    ],
+  },
+  {
+    header: 'HOZ - HTWK University Sports',
+    body: 'HTWK university sports app. You can find news on the topics of sports, education and health here, as well as tours through the city.',
+    links: [
+      {
+        text: 'Android',
+        link: 'https://play.google.com/store/apps/details?id=org.htwk.hozapp',
+      },
+      {
+        text: 'iOS',
+        link: 'https://apps.apple.com/us/app/hoz-htwk-hochschulsport/id6443671869',
+      },
+    ],
+  },
+];
