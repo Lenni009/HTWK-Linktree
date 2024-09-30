@@ -75,7 +75,7 @@ const title = computed(() => {
 </template>
 
 <style scoped lang="scss">
-.star-wrapper {
+button.star-wrapper {
   all: unset;
   align-self: baseline;
   cursor: pointer;
