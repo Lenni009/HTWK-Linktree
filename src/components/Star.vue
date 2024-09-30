@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { favouriteKey } from '../variables/localStorageKeys';
 import { useElementHover, useLocalStorage } from '@vueuse/core';
 import { useData } from 'vitepress';
 import { ref, computed, watch } from 'vue';
@@ -12,7 +13,7 @@ const props = defineProps<{
   id: string;
 }>();
 
-const state = useLocalStorage<string[]>('favourites', []);
+const state = useLocalStorage<string[]>(favouriteKey, []);
 
 const isFavourite = ref(state.value.includes(props.id));
 

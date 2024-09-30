@@ -11,5 +11,6 @@ defineProps<{
   <WebsiteCard
     v-for="site in sites"
     v-bind="site"
+    :key="site.id"
   />
 </template>
