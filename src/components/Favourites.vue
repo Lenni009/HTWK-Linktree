@@ -26,10 +26,10 @@ const validateDataFormat = (data: unknown): data is Website =>
 
 function mapData(dataset: unknown): Website[] {
   if (typeof dataset !== 'object' || !dataset) return [];
-  const datasetValues = Object.values(dataset).flat().toReversed();
+  const datasetValues = Object.values(dataset).flat();
   if (!Array.isArray(datasetValues)) return [];
   const websiteObjects = datasetValues.filter(validateDataFormat);
-  const usedObjects = websiteObjects.filter((item) => favourites.value.includes(item.id));
+  const usedObjects = websiteObjects.filter((item) => favourites.value.includes(item.id)).toReversed();
   return usedObjects;
 }
 
