@@ -1,8 +1,12 @@
 <script setup lang="ts">
-import { favouriteKey } from '../variables/localStorageKeys';
+import { favouriteKey } from '@/variables/localStorageKeys';
 import { useElementHover, useLocalStorage } from '@vueuse/core';
 import { useData } from 'vitepress';
 import { ref, computed, watch } from 'vue';
+import starYellow from '@/assets/star-yellow.svg';
+import starBlack from '@/assets/star-black.svg';
+import starWhite from '@/assets/star-white.svg';
+import starFilled from '@/assets/star-filled.svg';
 
 interface LanguageOption {
   add: string;
@@ -43,10 +47,10 @@ const languageOptions: Record<string, LanguageOption> = {
 };
 
 const svgType = computed(() => {
-  if (isFavourite.value) return 'filled';
-  if (isHovered.value) return 'yellow';
-  if (isDark.value) return 'white';
-  return 'black';
+  if (isFavourite.value) return starFilled;
+  if (isHovered.value) return starYellow;
+  if (isDark.value) return starWhite;
+  return starBlack;
 });
 
 const title = computed(() => {
@@ -65,7 +69,7 @@ const title = computed(() => {
   >
     <img
       :alt="title"
-      :src="`/src/assets/star-${svgType}.svg`"
+      :src="svgType"
     />
   </button>
 </template>
