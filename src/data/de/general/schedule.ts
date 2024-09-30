@@ -1,7 +1,8 @@
 import type { Website } from '@/types/card';
 
-export const schedule: Website[] = [
+const schedule: Website[] = [
   {
+    id: 'htwkalender',
     header: 'HTWKalender',
     body: `App um individuelle Kalender zu erstellen und in andere Kalendersoftware importieren zu können.
 
@@ -18,6 +19,7 @@ export const schedule: Website[] = [
     ],
   },
   {
+    id: 'seminarplan',
     header: 'Seminargruppenplan',
     body: 'Offizieller Seminargruppenplan der HTWK als Webansicht oder zum Ausdrucken.',
     links: [
@@ -28,6 +30,7 @@ export const schedule: Website[] = [
     ],
   },
   {
+    id: 'academiccalendar',
     header: 'Akademischer Kalender',
     body: 'Kalender mit Vorlesungszeiten, Vorlesungsfreien Zeiten, Prüfungswochen und anderen wichtigen Terminen für das Semester.',
     links: [
@@ -38,3 +41,5 @@ export const schedule: Website[] = [
     ],
   },
 ];
+
+export default schedule;

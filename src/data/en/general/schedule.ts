@@ -1,7 +1,8 @@
 import type { Website } from '@/types/card';
 
-export const schedule: Website[] = [
+const schedule: Website[] = [
   {
+    id: 'htwkalender',
     header: 'HTWKalender',
     body: `App to create individual calendars and import them into other calendar software.
 
@@ -18,6 +19,7 @@ export const schedule: Website[] = [
     ],
   },
   {
+    id: 'seminarplan',
     header: 'Seminar Group Plan',
     body: 'Official timetable of the HTWK available on the web oder for printing.',
     links: [
@@ -28,6 +30,7 @@ export const schedule: Website[] = [
     ],
   },
   {
+    id: 'academiccalendar',
     header: 'Academic Calendar',
     body: 'Calendar with lecture periods, lecture-free periods, exam weeks and other important dates for the semester.',
     links: [
@@ -38,3 +41,5 @@ export const schedule: Website[] = [
     ],
   },
 ];
+
+export default schedule;

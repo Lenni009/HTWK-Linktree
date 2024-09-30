@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress';
+import { fileURLToPath } from 'node:url';
 
 // https://vitepress.dev/reference/site-config
 export const shared = defineConfig({
@@ -20,5 +21,12 @@ export const shared = defineConfig({
     outline: 'deep',
 
     socialLinks: [{ icon: 'discord', link: 'https://discord.gg/em8phdkMsz' }],
+  },
+  vite: {
+    resolve: {
+      alias: {
+        '@': fileURLToPath(new URL('../../src', import.meta.url)),
+      },
+    },
   },
 });

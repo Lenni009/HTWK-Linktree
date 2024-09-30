@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import type { Card } from '../types/card';
+import type { Card } from '@/types/card';
 import PicoStyle from './PicoStyle.vue';
 import { ref, onMounted } from 'vue';
+import Star from './Star.vue';
 
 const props = defineProps<Card & { reverseHeaderOnMobile?: boolean }>();
 
@@ -30,19 +31,17 @@ onMounted(() => {
           >
             {{ header }}
           </component>
-          <slot name="meta"></slot>
+          <Star :id />
         </div>
         <p>
           <slot></slot>
         </p>
       </header>
-      <Transition>
-        <div class="project-desc-wrapper">
-          <p class="project-desc">
-            {{ body }}
-          </p>
-        </div>
-      </Transition>
+      <div class="project-desc-wrapper">
+        <p class="project-desc">
+          {{ body }}
+        </p>
+      </div>
     </article>
   </PicoStyle>
 </template>
@@ -53,8 +52,6 @@ onMounted(() => {
 
   .project-desc {
     white-space: pre-line;
-    min-height: 0;
-    margin: 0;
   }
 }
 
@@ -70,8 +67,9 @@ onMounted(() => {
 
   .header-left {
     display: flex;
-    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
   }
 
   .heading {

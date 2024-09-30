@@ -1,7 +1,8 @@
 import type { Website } from '@/types/card';
 
-export const groups: Website[] = [
+const groups: Website[] = [
   {
+    id: 'sports',
     header: 'Sports',
     body: `Available sports at the HTWK Leipzig and the University Leipzig. Sports programmes do not necessarily take place on the HTWK campus.
 
@@ -16,6 +17,7 @@ export const groups: Website[] = [
     ],
   },
   {
+    id: 'unigroups',
     header: 'University Groups',
     body: 'Groups about different topics and fields of interest.',
     links: [
@@ -26,3 +28,5 @@ export const groups: Website[] = [
     ],
   },
 ];
+
+export default groups;

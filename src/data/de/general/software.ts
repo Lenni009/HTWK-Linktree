@@ -1,7 +1,8 @@
 import type { Website } from '@/types/card';
 
-export const software: Website[] = [
+const software: Website[] = [
   {
+    id: 'office',
     header: 'Microsoft Office',
     body: `Studierende können die MS Office Suite kostenlos auf bis zu fünf PCs nutzen.
 
@@ -16,3 +17,5 @@ HTWK Passwort`,
     ],
   },
 ];
+
+export default software;

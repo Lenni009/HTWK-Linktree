@@ -1,7 +1,8 @@
 import type { Website } from '@/types/card';
 
-export const websites: Website[] = [
+const websites: Website[] = [
   {
+    id: 'htwkweb',
     header: 'HTWK Webseite',
     body: 'Webseite der HTWK mit allen wichtigen Informationen und weiterführenden Links.',
     links: [
@@ -12,6 +13,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'opal',
     header: 'OPAL',
     body: 'Vorlesungsorganisation und Kursmaterialien.',
     links: [
@@ -22,6 +24,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'outlook',
     header: 'Outlook',
     body: 'E-Mail Web App zum Empfangen und Versenden von E-Mails mit der HTWK E-Mail Adresse.',
     links: [
@@ -32,6 +35,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'library',
     header: 'Bibliothek',
     body: 'Webseite der Hochschulbibliothek. Katalog, Raumbuchung, Medien-/Bilddatenbank.',
     links: [
@@ -42,6 +46,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'studyportal',
     header: 'Studienportal',
     body: 'Portal zum Abrufen der Studienbescheinigung (Immatrikulationsbescheinigung), sowie Links zu weiteren relevanten Seiten wie Leistungsübersicht oder Prüfungsabmeldung.',
     links: [
@@ -52,6 +57,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'qis',
     header: 'QIS',
     body: 'Leistungsübersicht, Studienerfolgsmonitor und Prüfungsabmeldung.',
     links: [
@@ -62,6 +68,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'idm',
     header: 'Identity Management',
     body: `Portal zum Einsehen und Ändern der Nutzerdaten (z. B. Passwort). Die HTWK Card lässt sich auch hierüber sperren.
 
@@ -74,6 +81,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'intranet',
     header: 'Intranet',
     body: 'Interne Hochschulinformationen, z. B. Aktuelles aus der Hochschule oder Formulare.',
     links: [
@@ -84,6 +92,7 @@ export const websites: Website[] = [
     ],
   },
   {
+    id: 'wifi',
     header: 'WLAN',
     body: 'Anleitung zum Verbinden mit dem HTWK WLAN Netzwerk.',
     links: [
@@ -94,3 +103,5 @@ export const websites: Website[] = [
     ],
   },
 ];
+
+export default websites;

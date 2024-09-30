@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import Website from '../../src/components/Website.vue';
-import { cs } from '../../src/data/en/studies/cs';
+import CardList from '../../src/components/CardList.vue';
+import cs from '../../src/data/en/studies/cs';
 </script>
 
 # Study Course Specific Websites
@@ -15,9 +15,4 @@ This website was developed by a first-semester Media Informatics Bachelor studen
 
 These page are also valid for other computer science branches, for example media informatics.
 
-<Website
-  v-for="website in cs"
-  :body="website.body"
-  :header="website.header"
-  :links="website.links"
-/>
+<CardList :sites="cs" />

@@ -1,7 +1,8 @@
 import type { Website } from '@/types/card';
 
-export const socialMedia: Website[] = [
+const socialMedia: Website[] = [
   {
+    id: 'instagram',
     header: 'Instagram',
     body: 'Official Instagram account of the HTWK.',
     links: [
@@ -12,6 +13,7 @@ export const socialMedia: Website[] = [
     ],
   },
   {
+    id: 'tiktok',
     header: 'TikTok',
     body: 'Official TikTok account of the HTWK.',
     links: [
@@ -22,6 +24,7 @@ export const socialMedia: Website[] = [
     ],
   },
   {
+    id: 'facebook',
     header: 'Facebook',
     body: 'Official Facebook account of the HTWK.',
     links: [
@@ -32,6 +35,7 @@ export const socialMedia: Website[] = [
     ],
   },
   {
+    id: 'youtube',
     header: 'YouTube',
     body: 'Official YouTube account of the HTWK.',
     links: [
@@ -42,6 +46,7 @@ export const socialMedia: Website[] = [
     ],
   },
   {
+    id: 'discord',
     header: 'Discord Student Hub',
     body: `Central Discord student hub with all HTWK related Discord servers.
 
@@ -54,6 +59,7 @@ export const socialMedia: Website[] = [
     ],
   },
   {
+    id: 'reddit',
     header: 'Reddit',
     body: 'Subreddit for HTWK topics.',
     links: [
@@ -64,3 +70,5 @@ export const socialMedia: Website[] = [
     ],
   },
 ];
+
+export default socialMedia;

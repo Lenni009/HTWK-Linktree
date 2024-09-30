@@ -1,7 +1,8 @@
 import type { Website } from '@/types/card';
 
-export const locations: Website[] = [
+const locations: Website[] = [
   {
+    id: 'htwkarte',
     header: 'HTWKarte',
     body: `Interaktive Karte der Gebäude und Räume des südlichen Hochschulcampus mit Rauminfos und Kontaktdaten.
 
@@ -18,6 +19,7 @@ export const locations: Website[] = [
     ],
   },
   {
+    id: 'location',
     header: 'Lageplan',
     body: 'Liste aller Gebäude der HTWK in Leipzig.',
     links: [
@@ -28,3 +30,5 @@ export const locations: Website[] = [
     ],
   },
 ];
+
+export default locations;

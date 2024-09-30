@@ -15,4 +15,7 @@ hero:
     - theme: alt
       text: Spezielle Studiengänge
       link: /other/
+    - theme: alt
+      text: Favoriten
+      link: /favourites
 ---

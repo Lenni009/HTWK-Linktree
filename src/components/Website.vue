@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Card from './Card.vue';
-import type { Website } from '../types/card';
+import type { Website } from '@/types/card';
 
 defineProps<Website>();
 </script>
@@ -9,6 +9,7 @@ defineProps<Website>();
   <Card
     :body
     :header
+    :id
   >
     <template v-for="(item, index) in links">
       <template v-if="index"> | </template>
