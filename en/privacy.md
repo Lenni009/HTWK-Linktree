@@ -6,7 +6,7 @@ This privacy policy informs you about the type, scope and purpose of the collect
 
 ### Nutzung der App
 
-The HTWK Linktree does not collect or save personal user data. The app only offers a list of links.
+The favourite links are saved locally on your device and are never transferred to external devices. Other than that, no personal user data is collected or saved. No data leaves the local device.
 
 ### Hosting
 

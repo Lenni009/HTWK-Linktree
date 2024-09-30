@@ -6,7 +6,7 @@ Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zwe
 
 ### Nutzung der App
 
-Der HTWK Linktree erhebt oder speichert keine personenbezogenen Daten der Nutzenden. Die App bietet lediglich eine Liste an Links an.
+Die Link-Favoriten werden lokal auf dem Gerät gespeichert und nie an externe Geräte übertragen. Ansonsten werden keine personenbezogenen Daten erhoben und gespeichert. Keinerlei Daten verlassen das lokale Gerät.
 
 ### Hosting
 
