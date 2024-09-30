@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import CardList from '../../src/components/CardList.vue';
-import { cs } from '../../src/data/en/studies/cs';
+import cs from '../../src/data/en/studies/cs';
 </script>
 
 # Study Course Specific Websites

@@ -1,6 +1,6 @@
 import type { Website } from '@/types/card';
 
-export const mensa: Website[] = [
+const mensa: Website[] = [
   {
     id: 'mensamate',
     header: 'Mensa Mate',
@@ -30,3 +30,5 @@ export const mensa: Website[] = [
     ],
   },
 ];
+
+export default mensa;

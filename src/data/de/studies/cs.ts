@@ -1,6 +1,6 @@
 import type { Website } from '@/types/card';
 
-export const cs: Website[] = [
+const cs: Website[] = [
   {
     id: 'gitlab',
     header: 'GitLab',
@@ -24,3 +24,5 @@ export const cs: Website[] = [
     ],
   },
 ];
+
+export default cs;

@@ -1,6 +1,6 @@
 import type { Website } from '@/types/card';
 
-export const mobileApps: Website[] = [
+const mobileApps: Website[] = [
   {
     id: 'htwkapp',
     header: 'HTWK Leipzig',
@@ -32,3 +32,5 @@ export const mobileApps: Website[] = [
     ],
   },
 ];
+
+export default mobileApps;

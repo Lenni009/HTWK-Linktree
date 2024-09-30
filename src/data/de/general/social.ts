@@ -1,6 +1,6 @@
 import type { Website } from '@/types/card';
 
-export const socialMedia: Website[] = [
+const socialMedia: Website[] = [
   {
     id: 'instagram',
     header: 'Instagram',
@@ -70,3 +70,5 @@ export const socialMedia: Website[] = [
     ],
   },
 ];
+
+export default socialMedia;

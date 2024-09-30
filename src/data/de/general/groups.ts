@@ -1,6 +1,6 @@
 import type { Website } from '@/types/card';
 
-export const groups: Website[] = [
+const groups: Website[] = [
   {
     id: 'sports',
     header: 'Sport',
@@ -28,3 +28,5 @@ export const groups: Website[] = [
     ],
   },
 ];
+
+export default groups;

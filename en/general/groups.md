@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import CardList from '../../src/components/CardList.vue';
-import { groups } from '../../src/data/en/general/groups';
+import groups from '../../src/data/en/general/groups';
 </script>
 
 # University Groups

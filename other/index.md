@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import CardList from '../src/components/CardList.vue';
-import { cs } from '../src/data/de/studies/cs';
+import cs from '../src/data/de/studies/cs';
 </script>
 
 # Studiengang-spezifische Webseiten

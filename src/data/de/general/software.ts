@@ -1,6 +1,6 @@
 import type { Website } from '@/types/card';
 
-export const software: Website[] = [
+const software: Website[] = [
   {
     id: 'office',
     header: 'Microsoft Office',
@@ -17,3 +17,5 @@ HTWK Passwort`,
     ],
   },
 ];
+
+export default software;

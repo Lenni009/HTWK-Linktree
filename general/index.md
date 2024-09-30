@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import CardList from '../src/components/CardList.vue';
-import { websites } from '../src/data/de/general/websites';
+import websites from '../src/data/de/general/websites';
 </script>
 
 # Webseiten

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import CardList from '../src/components/CardList.vue';
-import { socialMedia } from '../src/data/de/general/social';
+import socialMedia from '../src/data/de/general/social';
 </script>
 
 # Social Media
