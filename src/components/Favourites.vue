@@ -29,7 +29,7 @@ function mapData(dataset: unknown): Website[] {
   const datasetValues = Object.values(dataset).flat();
   if (!Array.isArray(datasetValues)) return [];
   const websiteObjects = datasetValues.filter(validateDataFormat);
-  const usedObjects = websiteObjects.filter((item) => favourites.value.includes(item.id)).toReversed();
+  const usedObjects = favourites.value.flatMap((id) => websiteObjects.find((item) => id === item.id) ?? []);
   return usedObjects;
 }
 
