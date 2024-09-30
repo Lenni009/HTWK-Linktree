@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Card from './Card.vue';
-import type { Website } from '../types/card';
+import type { Website } from '@/types/card';
 
 defineProps<Website>();
 </script>

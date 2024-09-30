@@ -3,7 +3,7 @@ import { useData } from 'vitepress';
 import CardList from './CardList.vue';
 import type { Website } from '@/types/card';
 import { useLocalStorage } from '@vueuse/core';
-import { favouriteKey } from '../variables/localStorageKeys';
+import { favouriteKey } from '@/variables/localStorageKeys';
 import { computed } from 'vue';
 
 const { lang } = useData();

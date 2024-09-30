@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Card } from '../types/card';
+import type { Card } from '@/types/card';
 import PicoStyle from './PicoStyle.vue';
 import { ref, onMounted } from 'vue';
 import Star from './Star.vue';
