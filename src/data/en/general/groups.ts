@@ -2,7 +2,7 @@ import type { Website } from '@/types/card';
 
 export const groups: Website[] = [
   {
-    header: 'Sport',
+    header: 'Sports',
     body: `Available sports at the HTWK Leipzig and the University Leipzig. Sports programmes do not necessarily take place on the HTWK campus.
 
     The costs stated are per semester.

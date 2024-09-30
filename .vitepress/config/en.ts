@@ -33,6 +33,10 @@ export const en = defineConfig({
               link: '/groups',
             },
             {
+              text: 'Mobile Apps',
+              link: '/mobile',
+            },
+            {
               text: 'Software',
               link: '/software',
             },

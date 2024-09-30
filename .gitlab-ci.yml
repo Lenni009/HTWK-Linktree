@@ -4,3 +4,5 @@ build-job:
     - npm ci
     - npm run build
     - npx wrangler pages deploy .vitepress/dist --project-name=htwk-linktree --branch=main
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
