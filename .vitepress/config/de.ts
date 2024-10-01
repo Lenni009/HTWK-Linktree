@@ -75,7 +75,6 @@ export const de = defineConfig({
     nav: [
       { text: 'Allgemein', link: '/general/', activeMatch: '/general/' },
       { text: 'Spezielle Studiengänge', link: '/other/', activeMatch: '/other/' },
-      { text: 'Favoriten', link: '/favourites', activeMatch: '/favourites' },
     ],
 
     footer: {

@@ -29,6 +29,8 @@ watch(isFavourite, (newVal) => {
   }
 });
 
+watch(state, (newState) => (isFavourite.value = newState.includes(props.id)));
+
 const hoverElement = ref<HTMLButtonElement | null>(null);
 
 const isHovered = useElementHover(hoverElement);

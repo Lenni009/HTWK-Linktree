@@ -15,7 +15,12 @@ hero:
     - theme: alt
       text: Specific Studies
       link: /en/other/
-    - theme: alt
-      text: Favourites
-      link: /en/favourites
 ---
+
+<script setup lang="ts">
+import LinkSearch from '/src/components/LinkSearch.vue';
+</script>
+
+<hr>
+
+<LinkSearch />

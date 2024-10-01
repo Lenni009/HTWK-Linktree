@@ -15,7 +15,12 @@ hero:
     - theme: alt
       text: Spezielle Studiengänge
       link: /other/
-    - theme: alt
-      text: Favoriten
-      link: /favourites
 ---
+
+<script setup lang="ts">
+import LinkSearch from '/src/components/LinkSearch.vue';
+</script>
+
+<hr>
+
+<LinkSearch />
