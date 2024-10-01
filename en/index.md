@@ -15,7 +15,4 @@ hero:
     - theme: alt
       text: Specific Studies
       link: /en/other/
-    - theme: alt
-      text: Favourites
-      link: /en/favourites
 ---

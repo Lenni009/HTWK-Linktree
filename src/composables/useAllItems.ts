@@ -22,7 +22,8 @@ export function useAllItems() {
     const flattenedWebsites = Object.values(usedDataSet.value).flat();
     if (!Array.isArray(flattenedWebsites)) return [];
     const websiteObjects = flattenedWebsites.filter(validateDataFormat);
-    return websiteObjects;
+    const sortedWebsiteObjects = websiteObjects.toSorted((a, b) => (a.header < b.header ? -1 : 1));
+    return sortedWebsiteObjects;
   });
 
   return { allLinks: websiteArray };
