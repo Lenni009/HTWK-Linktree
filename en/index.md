@@ -16,3 +16,11 @@ hero:
       text: Specific Studies
       link: /en/other/
 ---
+
+<script setup lang="ts">
+import LinkSearch from '/src/components/LinkSearch.vue';
+</script>
+
+<hr>
+
+<LinkSearch />
