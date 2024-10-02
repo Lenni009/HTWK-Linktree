@@ -34,6 +34,7 @@ const searchResults = computed(() => {
       <input
         v-model="searchTerm"
         type="search"
+        autofocus
       />
     </search>
 
