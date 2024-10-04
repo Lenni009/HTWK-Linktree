@@ -5,6 +5,7 @@ import CardList from './CardList.vue';
 import PicoStyle from './PicoStyle.vue';
 import { useLocalStorage } from '@vueuse/core';
 import { favouriteKey } from '@/variables/localStorageKeys';
+import { mapIds } from '@/helpers/mapping';
 
 const favourites = useLocalStorage<string[]>(favouriteKey, []);
 
@@ -12,7 +13,7 @@ const { allLinks } = useAllItems();
 
 const allLinksWithFavouritesFirst = computed(() => {
   const itemsWithoutFavourites = allLinks.value.filter((item) => !favourites.value.includes(item.id));
-  const mappedFavouriteItems = favourites.value.flatMap((id) => allLinks.value.find((item) => id === item.id) ?? []);
+  const mappedFavouriteItems = mapIds(favourites.value, allLinks.value);
   return [...mappedFavouriteItems, ...itemsWithoutFavourites];
 });
 
