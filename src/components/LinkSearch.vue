@@ -7,10 +7,13 @@ import { useLocalStorage } from '@vueuse/core';
 import { favouriteKey } from '@/variables/localStorageKeys';
 import { mapIds } from '@/helpers/mapping';
 import type { Website } from '@/types/card';
+import { useData } from 'vitepress';
 
 const favourites = useLocalStorage<string[]>(favouriteKey, []);
 
 const { allLinks } = useAllItems();
+
+const { lang } = useData();
 
 const searchTerm = ref('');
 
@@ -27,6 +30,30 @@ function isItemSearched(websiteObj: Website, searchTerm: string) {
   const bodyHasSearchTerm = websiteObj.body.toLowerCase().includes(lowerCaseSearchTerm);
   return headerHasSearchTerm || bodyHasSearchTerm;
 }
+
+interface LocData {
+  [lang: string]: {
+    favouritesHeader: string;
+    otherHeader: string;
+    noResults: string;
+    noFavourites: string;
+  };
+}
+
+const locData: LocData = {
+  de: {
+    favouritesHeader: 'Favoriten',
+    otherHeader: 'Alle Seiten',
+    noResults: 'Keine Ergebnisse',
+    noFavourites: 'Noch keine Favoriten markiert',
+  },
+  en: {
+    favouritesHeader: 'Favourites',
+    otherHeader: 'All Sites',
+    noResults: 'No results',
+    noFavourites: 'No favourites marked yet',
+  },
+};
 </script>
 
 <template>
@@ -39,24 +66,22 @@ function isItemSearched(websiteObj: Website, searchTerm: string) {
       />
     </search>
 
-    <!--TODO: don't duplicate code-->
-
     <section>
-      <h2>Favourites</h2>
+      <h2>{{ locData[lang].favouritesHeader }}</h2>
       <CardList
         v-if="favouriteLinks.length"
         :sites="favouriteLinks"
       />
-      <p v-else>No results</p>
+      <p v-else>{{ favourites.length ? locData[lang].noResults : locData[lang].noFavourites }}</p>
     </section>
 
     <section>
-      <h2>All Sites</h2>
+      <h2>{{ locData[lang].otherHeader }}</h2>
       <CardList
         v-if="otherLinks.length"
         :sites="otherLinks"
       />
-      <p v-else>No results</p>
+      <p v-else>{{ locData[lang].noResults }}</p>
     </section>
   </PicoStyle>
 </template>
