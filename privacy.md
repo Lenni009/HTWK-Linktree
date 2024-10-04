@@ -6,7 +6,7 @@ Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zwe
 
 ### Nutzung der App
 
-Die Link-Favoriten werden lokal auf dem Gerät gespeichert und verarbeitet und nie an externe Geräte übertragen. Ansonsten werden keine personenbezogenen Daten erhoben und gespeichert. Keinerlei Daten verlassen das lokale Gerät.
+Die Link-Favoriten sowie die Sortierung der Einträge werden lokal auf dem Gerät gespeichert und verarbeitet und nie an externe Geräte übertragen. Ansonsten werden keine personenbezogenen Daten erhoben und gespeichert. Keinerlei Daten verlassen das lokale Gerät.
 
 ### Hosting
 
