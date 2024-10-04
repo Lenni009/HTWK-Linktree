@@ -5,7 +5,7 @@ import { useData } from 'vitepress';
 import { VueDraggable } from 'vue-draggable-plus';
 import { ref, computed, watchEffect } from 'vue';
 import { syncRefs, useLocalStorage } from '@vueuse/core';
-import { sortKey } from '@/variables/localStorageKeys';
+import { favouriteKey, sortKey } from '@/variables/localStorageKeys';
 import { mapIds } from '@/helpers/mapping';
 
 const props = defineProps<{
@@ -19,6 +19,7 @@ const siteId = computed(() =>
 );
 
 const sortingState = useLocalStorage<Record<string, string[]>>(sortKey, {});
+const favourites = useLocalStorage<string[]>(favouriteKey, []);
 
 const sortingKeys = computed(() => sortingState.value[siteId.value] ?? []);
 const linkKeys = ref<string[]>([]);
@@ -29,7 +30,9 @@ function buildSortedList() {
   const itemsNotInIds = props.sites.filter((item) => !linkKeys.value.includes(item.id));
   const missingItems = itemsNotInIds.map((item) => ({ item, index: props.sites.indexOf(item) }));
   missingItems.forEach((item) => orderedItems.splice(item.index, 0, item.item));
-  return orderedItems;
+  const orderedFavourites = orderedItems.filter((item) => favourites.value.includes(item.id));
+  const orderedItemsWithoutFavourites = orderedItems.filter((item) => !favourites.value.includes(item.id));
+  return [...orderedFavourites, ...orderedItemsWithoutFavourites];
 }
 
 const sortedSites = computed(buildSortedList);
