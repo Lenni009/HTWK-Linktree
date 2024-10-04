@@ -2,10 +2,10 @@
 
 ## Postal Address
 
-Lennart Yaguboglu<br>
-Schmiedstraße 20<br>
-06112 Halle (Saale)<br>
-Germany
+HTWK Leipzig<br>
+Fachschaftsrat Informatik & Medien<br>
+Postfach 30 11 66<br>
+04251 Leipzig
 
 ## Responsible Person for the Website
 
