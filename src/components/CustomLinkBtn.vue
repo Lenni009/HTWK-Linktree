@@ -131,7 +131,12 @@ function removeLink(link: Link) {
         id="add-close-form"
         method="dialog"
       >
-        <button @click="addEntry">Add</button>
+        <button
+          :disabled="!links.length || !linkHeader"
+          @click="addEntry"
+        >
+          Add
+        </button>
         <button
           class="secondary"
           @click="clearInputs"
@@ -173,6 +178,7 @@ function removeLink(link: Link) {
       right: 0.5rem;
       cursor: pointer;
       opacity: 0.7;
+      transition: opacity var(--pico-transition);
       z-index: 2;
 
       &:hover {
@@ -189,7 +195,7 @@ function removeLink(link: Link) {
 
   button {
     margin-block-end: 0;
-    flex-grow: 1;
+    flex: 1;
   }
 }
 </style>
