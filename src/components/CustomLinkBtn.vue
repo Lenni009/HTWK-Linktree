@@ -1,8 +1,11 @@
 <script setup lang="ts">
+import { useI18n } from '@/composables/useI18n';
 import type { Link, Website } from '@/types/card';
 import { customEntriesKey, idKey } from '@/variables/localStorageKeys';
 import { useLocalStorage } from '@vueuse/core';
 import { ref } from 'vue';
+
+const { i18n } = useI18n();
 
 const customLinkModal = ref<HTMLDialogElement | null>(null);
 
@@ -72,43 +75,44 @@ function removeLink(link: Link) {
           class="close"
           form="add-close-form"
         ></button>
-        <p class="dialog-heading">Add Link</p>
+        <p class="dialog-heading">{{ i18n.addLinkButton }}</p>
       </header>
 
       <form @submit.prevent>
         <p>
-          Hier hinzugefügte Links sind nicht für Andere Sichtbar. Nutze dafür bitte das
+          {{ i18n.linkAddDisclaimer.main }}
           <a
             href="https://forms.gle/YP2f5McjCNdSzZED6"
             rel="noopener noreferrer"
             target="_blank"
-            >Formular</a
-          >.
+            >{{ i18n.linkAddDisclaimer.form }}</a
+          >
         </p>
         <input
           v-model.trim="linkHeader"
-          placeholder="Title"
+          :placeholder="i18n.linkHeaderPlaceholder"
         />
         <textarea
           v-model.trim="linkBody"
-          placeholder="Description"
+          :placeholder="i18n.linkBodyPlaceholder"
         ></textarea>
         <fieldset role="group">
           <input
             v-model.trim="linkText"
+            :placeholder="i18n.linkTextPlaceholder"
             type="text"
-            placeholder="Name"
           />
           <input
             v-model.trim="linkUrl"
+            :placeholder="i18n.linkUrlPlaceholder"
             type="url"
-            placeholder="Address"
           />
           <button
             :disabled="!linkUrl || !linkText"
+            class="add-link-btn"
             @click="addLink"
           >
-            Add&nbsp;Link
+            {{ i18n.addLinkButton }}
           </button>
         </fieldset>
       </form>
@@ -137,13 +141,13 @@ function removeLink(link: Link) {
           :disabled="!links.length || !linkHeader"
           @click="addEntry"
         >
-          Add
+          {{ i18n.confirmLinkButton }}
         </button>
         <button
           class="secondary"
           @click="clearInputs"
         >
-          Cancel
+          {{ i18n.cancelLinkButton }}
         </button>
       </form>
     </article>
@@ -161,6 +165,10 @@ function removeLink(link: Link) {
 
 .dialog-heading {
   font-weight: bold;
+}
+
+.add-link-btn {
+  text-wrap: nowrap;
 }
 
 .badge-list {

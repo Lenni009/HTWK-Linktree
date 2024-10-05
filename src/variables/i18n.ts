@@ -1,0 +1,48 @@
+import type { LocData } from '@/types/i18n';
+
+export const i18n: LocData = {
+  de: {
+    favouritesHeader: 'Favoriten',
+    customHeader: 'Eigene Seiten',
+    otherHeader: 'Alle Seiten',
+    noResults: 'Keine Ergebnisse',
+    noFavourites: 'Noch keine Favoriten markiert',
+    noCustoms: 'Noch keine eigenen Seiten hinzugefügt',
+    addFav: 'Als Favorit markieren',
+    removeFav: 'Von Favoriten entfernen',
+    addLinkButton: 'Link hinzufügen',
+    addLinkHeader: 'Link hinzufügen',
+    confirmLinkButton: 'Hinzufügen',
+    cancelLinkButton: 'Abbrechen',
+    linkAddDisclaimer: {
+      main: ' Hier hinzugefügte Links sind nicht für Andere Sichtbar. Nutze dafür bitte das Formular:',
+      form: 'Formular',
+    },
+    linkHeaderPlaceholder: 'Beschreibung',
+    linkBodyPlaceholder: 'Titel',
+    linkTextPlaceholder: 'Name',
+    linkUrlPlaceholder: 'Adresse',
+  },
+  en: {
+    favouritesHeader: 'Favourites',
+    customHeader: 'Custom Sites',
+    otherHeader: 'All Sites',
+    noResults: 'No results',
+    noFavourites: 'No favourites marked yet',
+    noCustoms: 'No custom sites added',
+    addFav: 'Mark as Favourite',
+    removeFav: 'Remove from Favourites',
+    addLinkHeader: 'Add link',
+    addLinkButton: 'Add link',
+    confirmLinkButton: 'Add',
+    cancelLinkButton: 'Cancel',
+    linkAddDisclaimer: {
+      main: 'Links added here do not show up for other people. Please use the form for that:',
+      form: 'Form',
+    },
+    linkHeaderPlaceholder: 'Description',
+    linkBodyPlaceholder: 'Title',
+    linkTextPlaceholder: 'Name',
+    linkUrlPlaceholder: 'Address',
+  },
+};

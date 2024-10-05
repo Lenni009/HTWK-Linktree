@@ -7,11 +7,7 @@ import starYellow from '@/assets/star-yellow.svg';
 import starBlack from '@/assets/star-black.svg';
 import starWhite from '@/assets/star-white.svg';
 import starFilled from '@/assets/star-filled.svg';
-
-interface LanguageOption {
-  add: string;
-  remove: string;
-}
+import { useI18n } from '@/composables/useI18n';
 
 const props = defineProps<{
   id: string;
@@ -35,18 +31,8 @@ const hoverElement = ref<HTMLButtonElement | null>(null);
 
 const isHovered = useElementHover(hoverElement);
 
-const { isDark, lang } = useData();
-
-const languageOptions: Record<string, LanguageOption> = {
-  de: {
-    add: 'Als Favorit markieren',
-    remove: 'Von Favoriten entfernen',
-  },
-  en: {
-    add: 'Mark as Favourite',
-    remove: 'Remove from Favourites',
-  },
-};
+const { isDark } = useData();
+const { i18n } = useI18n();
 
 const svgType = computed(() => {
   if (isFavourite.value) return starFilled;
@@ -56,8 +42,8 @@ const svgType = computed(() => {
 });
 
 const title = computed(() => {
-  if (isFavourite.value) return languageOptions[lang.value].remove;
-  return languageOptions[lang.value].add;
+  if (isFavourite.value) return i18n.value.removeFav;
+  return i18n.value.addFav;
 });
 </script>
 

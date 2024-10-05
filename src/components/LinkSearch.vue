@@ -7,15 +7,15 @@ import { useLocalStorage } from '@vueuse/core';
 import { customEntriesKey, favouriteKey } from '@/variables/localStorageKeys';
 import { mapIds } from '@/helpers/mapping';
 import type { Website } from '@/types/card';
-import { useData } from 'vitepress';
 import CustomLinkBtn from './CustomLinkBtn.vue';
+import { useI18n } from '@/composables/useI18n';
 
 const favourites = useLocalStorage<string[]>(favouriteKey, []);
 const customs = useLocalStorage<Website[]>(customEntriesKey, []);
 
 const { allLinks } = useAllItems();
 
-const { lang } = useData();
+const { i18n } = useI18n();
 
 const searchTerm = ref('');
 
@@ -37,36 +37,6 @@ function isItemSearched(websiteObj: Website, searchTerm: string) {
   const bodyHasSearchTerm = websiteObj.body.toLowerCase().includes(lowerCaseSearchTerm);
   return headerHasSearchTerm || bodyHasSearchTerm;
 }
-
-interface LocData {
-  [lang: string]: {
-    favouritesHeader: string;
-    customHeader: string;
-    otherHeader: string;
-    noResults: string;
-    noFavourites: string;
-    noCustoms: string;
-  };
-}
-
-const locData: LocData = {
-  de: {
-    favouritesHeader: 'Favoriten',
-    customHeader: 'Eigene Seiten',
-    otherHeader: 'Alle Seiten',
-    noResults: 'Keine Ergebnisse',
-    noFavourites: 'Noch keine Favoriten markiert',
-    noCustoms: 'Noch keine eigenen Seiten hinzugefügt',
-  },
-  en: {
-    favouritesHeader: 'Favourites',
-    customHeader: 'Custom Sites',
-    otherHeader: 'All Sites',
-    noResults: 'No results',
-    noFavourites: 'No favourites marked yet',
-    noCustoms: 'No custom sites added',
-  },
-};
 </script>
 
 <template>
@@ -83,30 +53,30 @@ const locData: LocData = {
     </div>
 
     <section v-if="favourites.length || !searchTerm">
-      <h2>{{ locData[lang].favouritesHeader }}</h2>
+      <h2>{{ i18n.favouritesHeader }}</h2>
       <CardList
         v-if="favouriteLinks.length"
         :sites="favouriteLinks"
       />
-      <p v-else>{{ favourites.length ? locData[lang].noResults : locData[lang].noFavourites }}</p>
+      <p v-else>{{ favourites.length ? i18n.noResults : i18n.noFavourites }}</p>
     </section>
 
     <section v-if="customs.length || !searchTerm">
-      <h2>{{ locData[lang].customHeader }}</h2>
+      <h2>{{ i18n.customHeader }}</h2>
       <CardList
         v-if="customLinks.length"
         :sites="customLinks"
       />
-      <p v-else>{{ customLinks.length ? locData[lang].noResults : locData[lang].noCustoms }}</p>
+      <p v-else>{{ customLinks.length ? i18n.noResults : i18n.noCustoms }}</p>
     </section>
 
     <section>
-      <h2>{{ locData[lang].otherHeader }}</h2>
+      <h2>{{ i18n.otherHeader }}</h2>
       <CardList
         v-if="otherLinks.length"
         :sites="otherLinks"
       />
-      <p v-else>{{ locData[lang].noResults }}</p>
+      <p v-else>{{ i18n.noResults }}</p>
     </section>
   </PicoStyle>
 </template>
