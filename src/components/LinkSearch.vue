@@ -20,9 +20,13 @@ const { lang } = useData();
 const searchTerm = ref('');
 
 const favouriteLinks = computed(() =>
-  mapIds(favourites.value, allLinks.value).filter((item) => isItemSearched(item, searchTerm.value))
+  mapIds(favourites.value, [...allLinks.value, ...customs.value]).filter((item) =>
+    isItemSearched(item, searchTerm.value)
+  )
 );
-const customLinks = computed(() => customs.value.filter((item) => isItemSearched(item, searchTerm.value)));
+const customLinks = computed(() =>
+  customs.value.filter((item) => !favourites.value.includes(item.id) && isItemSearched(item, searchTerm.value))
+);
 const otherLinks = computed(() =>
   allLinks.value.filter((item) => !favourites.value.includes(item.id) && isItemSearched(item, searchTerm.value))
 );
