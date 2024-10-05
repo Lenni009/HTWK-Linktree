@@ -75,7 +75,7 @@ function removeLink(link: Link) {
           class="close"
           form="add-close-form"
         ></button>
-        <p class="dialog-heading">{{ i18n.addLinkButton }}</p>
+        <p class="font-weight-bold">{{ i18n.addLinkButton }}</p>
       </header>
 
       <form @submit.prevent>
@@ -161,10 +161,6 @@ function removeLink(link: Link) {
   display: flex;
   justify-content: center;
   align-items: center;
-}
-
-.dialog-heading {
-  font-weight: bold;
 }
 
 .add-link-btn {
