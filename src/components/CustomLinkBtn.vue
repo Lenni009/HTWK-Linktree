@@ -44,6 +44,7 @@ function addEntry() {
     links: links.value,
   };
   customEntries.value.push(newWebsite);
+  closeModal();
   clearInputs();
 }
 
