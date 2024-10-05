@@ -11,7 +11,7 @@ import { useData } from 'vitepress';
 import CustomLinkBtn from './CustomLinkBtn.vue';
 
 const favourites = useLocalStorage<string[]>(favouriteKey, []);
-const customs = useLocalStorage<string[]>(customEntriesKey, []);
+const customs = useLocalStorage<Website[]>(customEntriesKey, []);
 
 const { allLinks } = useAllItems();
 
@@ -22,9 +22,7 @@ const searchTerm = ref('');
 const favouriteLinks = computed(() =>
   mapIds(favourites.value, allLinks.value).filter((item) => isItemSearched(item, searchTerm.value))
 );
-const customLinks = computed(() =>
-  mapIds(customs.value, allLinks.value).filter((item) => isItemSearched(item, searchTerm.value))
-);
+const customLinks = computed(() => customs.value.filter((item) => isItemSearched(item, searchTerm.value)));
 const otherLinks = computed(() =>
   allLinks.value.filter((item) => !favourites.value.includes(item.id) && isItemSearched(item, searchTerm.value))
 );
@@ -80,7 +78,7 @@ const locData: LocData = {
       <CustomLinkBtn />
     </div>
 
-    <section>
+    <section v-if="favourites.length || !searchTerm">
       <h2>{{ locData[lang].favouritesHeader }}</h2>
       <CardList
         v-if="favouriteLinks.length"
@@ -89,7 +87,7 @@ const locData: LocData = {
       <p v-else>{{ favourites.length ? locData[lang].noResults : locData[lang].noFavourites }}</p>
     </section>
 
-    <section>
+    <section v-if="customs.length || !searchTerm">
       <h2>{{ locData[lang].customHeader }}</h2>
       <CardList
         v-if="customLinks.length"
