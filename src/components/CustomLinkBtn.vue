@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Link, Website } from '@/types/card';
-import { customEntriesKey } from '@/variables/localStorageKeys';
+import { customEntriesKey, idKey } from '@/variables/localStorageKeys';
 import { useLocalStorage } from '@vueuse/core';
 import { ref } from 'vue';
 
@@ -10,14 +10,13 @@ const openModal = () => customLinkModal.value?.showModal();
 const closeModal = () => customLinkModal.value?.close();
 
 const customEntries = useLocalStorage<Website[]>(customEntriesKey, []);
+const id = useLocalStorage<number>(idKey, 0);
 
 const linkUrl = ref('');
 const linkText = ref('');
 const linkHeader = ref('');
 const linkBody = ref('');
 const links = ref<Link[]>([]);
-
-let id = 0;
 
 function clearInputs() {
   linkUrl.value = '';
@@ -26,6 +25,7 @@ function clearInputs() {
   linkBody.value = '';
   links.value = [];
 }
+
 function addLink() {
   const newLink: Link = {
     link: linkUrl.value,
@@ -35,9 +35,10 @@ function addLink() {
   linkUrl.value = '';
   linkText.value = '';
 }
+
 function addEntry() {
   const newWebsite: Website = {
-    id: `custom-${id++}`,
+    id: `custom-${id.value++}`,
     header: linkHeader.value,
     body: linkBody.value,
     links: links.value,
