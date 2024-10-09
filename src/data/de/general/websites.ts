@@ -69,7 +69,7 @@ const websites: Website[] = [
   },
   {
     id: 'idm',
-    header: 'Identity Management',
+    header: 'Identitätsmanagement',
     body: `Portal zum Einsehen und Ändern der Nutzerdaten (z. B. Passwort). Die HTWK Card lässt sich auch hierüber sperren.
 
     Bietet außerdem die Möglichkeit, Daten an Dritte zu übermitteln, um Zugriff auf deren Software zu erhalten (z. B. Microsoft / Adobe).`,
