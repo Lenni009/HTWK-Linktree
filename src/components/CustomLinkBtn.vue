@@ -13,7 +13,7 @@ const customLinkModal = ref<HTMLDialogElement | null>(null);
 const openModal = () => customLinkModal.value?.showModal();
 const closeModal = () => customLinkModal.value?.close();
 
-const customEntries = useLocalStorage<UserLocalStorage>(userKey, rawUserObj);
+const customEntries = useLocalStorage<UserLocalStorage>(userKey, structuredClone(rawUserObj));
 const id = useLocalStorage<number>(idKey, 0);
 
 const linkUrl = ref('');

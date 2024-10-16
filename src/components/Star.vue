@@ -14,7 +14,7 @@ const props = defineProps<{
   id: string;
 }>();
 
-const state = useLocalStorage<UserLocalStorage>(userKey, rawUserObj);
+const state = useLocalStorage<UserLocalStorage>(userKey, structuredClone(rawUserObj));
 
 const isFavourite = ref(state.value.favourites.includes(props.id));
 
