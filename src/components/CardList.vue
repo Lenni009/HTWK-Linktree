@@ -5,7 +5,7 @@ import { useData } from 'vitepress';
 import { VueDraggable } from 'vue-draggable-plus';
 import { ref, computed, watchEffect } from 'vue';
 import { syncRefs, useLocalStorage } from '@vueuse/core';
-import { sortKey } from '@/variables/localStorageKeys';
+import { sortKey } from '@/variables/localStorage';
 import { mapIds } from '@/helpers/mapping';
 
 const props = defineProps<{

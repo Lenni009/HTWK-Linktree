@@ -4,7 +4,7 @@ export interface Card {
   id: string;
 }
 
-interface Link {
+export interface Link {
   link: string;
   text: string;
 }
