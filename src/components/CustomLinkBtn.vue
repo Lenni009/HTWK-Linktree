@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { useI18n } from '@/composables/useI18n';
 import type { Link, Website } from '@/types/card';
-import { customEntriesKey, idKey } from '@/variables/localStorageKeys';
+import type { UserLocalStorage } from '@/types/localStorage';
+import { idKey, rawUserObj, userKey } from '@/variables/localStorage';
 import { useLocalStorage } from '@vueuse/core';
 import { ref } from 'vue';
 
@@ -12,7 +13,7 @@ const customLinkModal = ref<HTMLDialogElement | null>(null);
 const openModal = () => customLinkModal.value?.showModal();
 const closeModal = () => customLinkModal.value?.close();
 
-const customEntries = useLocalStorage<Website[]>(customEntriesKey, []);
+const customEntries = useLocalStorage<UserLocalStorage>(userKey, rawUserObj);
 const id = useLocalStorage<number>(idKey, 0);
 
 const linkUrl = ref('');
@@ -46,7 +47,7 @@ function addEntry() {
     body: linkBody.value,
     links: links.value,
   };
-  customEntries.value.push(newWebsite);
+  customEntries.value.customSites.push(newWebsite);
   closeModal();
   clearInputs();
 }

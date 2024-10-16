@@ -6,6 +6,7 @@ import Star from './Star.vue';
 import dragIndicatorBlack from '@/assets/drag-indicator-black.svg';
 import dragIndicatorWhite from '@/assets/drag-indicator-white.svg';
 import { useData } from 'vitepress';
+import TrashIcon from './TrashIcon.vue';
 
 const props = defineProps<Card & { reverseHeaderOnMobile?: boolean }>();
 
@@ -29,6 +30,8 @@ onMounted(() => {
   const h2 = document.querySelector('h2');
   headingLevel.value = h2 ? 'h3' : 'h2';
 });
+
+const isCustomLink = computed(() => props.id.startsWith('custom-'));
 </script>
 
 <template>
@@ -53,11 +56,17 @@ onMounted(() => {
             <slot></slot>
           </p>
         </div>
-        <img
-          :src="activeDragIcon"
-          alt="Drag card"
-          class="handle"
-        />
+        <div class="controls-right">
+          <TrashIcon
+            v-if="isCustomLink"
+            :link-id="id"
+          />
+          <img
+            :src="activeDragIcon"
+            alt="Drag card"
+            class="handle"
+          />
+        </div>
       </header>
       <div class="project-desc-wrapper">
         <p class="project-desc">
@@ -80,6 +89,10 @@ onMounted(() => {
     display: flex;
     gap: 0.5rem;
     justify-content: space-between;
+
+    .controls-right {
+      display: flex;
+    }
 
     .handle {
       cursor: grab;
