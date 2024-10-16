@@ -6,6 +6,8 @@ const software: Website[] = [
     header: 'Microsoft Office',
     body: `Studierende können die MS Office Suite kostenlos auf bis zu fünf PCs nutzen.
 
+Vorher muss die Zustimmung zur Datenübertragung an Microsoft über das Identitätsmanagementportal erteilt werden.
+
 Login:
 <Namenskürzel>@htwk-leipzig.de
 HTWK Passwort`,
