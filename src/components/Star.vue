@@ -22,7 +22,7 @@ watch(isFavourite, (newVal) => {
   if (newVal) {
     state.value.favourites.push(props.id);
   } else {
-    state.value = { ...state.value, favourites: state.value.favourites.filter((item) => item !== props.id) };
+    state.value.favourites = state.value.favourites.filter((item) => item !== props.id);
   }
 });
 
