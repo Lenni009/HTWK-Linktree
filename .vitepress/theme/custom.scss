@@ -31,6 +31,7 @@ p:has(img[src$='#fsr-logo']) {
   display: block;
   margin-inline: auto;
 
+  // this is only possible with scss and will break with vanilla CSS
   .dark & {
     filter: invert(1);
   }
