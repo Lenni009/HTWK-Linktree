@@ -4,7 +4,7 @@ const mensa: Website[] = [
   {
     id: 'mensamate',
     header: 'Mensa Mate',
-    body: `App um den Speiseplan der Mensa im Lipsiusbau einzusehen. Sie bietet außerdem ein System um den Sitzplatz mit anderen zu teilen sowie KI-generierte Bilder und Nährstoffdaten.
+    body: `App um den Speiseplan der Mensa im Lipsius-Bau einzusehen. Sie bietet außerdem ein System um den Sitzplatz mit anderen zu teilen sowie KI-generierte Bilder und Nährstoffdaten.
 
     Wird von Studierenden entwickelt.`,
     links: [

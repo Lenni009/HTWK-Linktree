@@ -5,6 +5,6 @@ import mensa from '../src/data/de/general/mensa';
 
 # Mensa
 
-Speisepläne der Mensa im Lipsiusbau.
+Speisepläne der Mensa im Lipsius-Bau.
 
 <CardList :sites="mensa" />
