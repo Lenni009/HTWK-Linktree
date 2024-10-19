@@ -15,7 +15,7 @@ const cs: Website[] = [
   {
     id: 'autotool',
     header: 'Autotool',
-    body: 'Course assignments.',
+    body: 'Course assignments for specific modules. Is only used by some lecturers.',
     links: [
       {
         text: 'Website',
