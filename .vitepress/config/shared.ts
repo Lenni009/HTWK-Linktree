@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitepress';
 import { fileURLToPath } from 'node:url';
+import { gitlabIcon } from '../../src/assets/gitlab';
 
 // https://vitepress.dev/reference/site-config
 export const shared = defineConfig({
@@ -20,7 +21,15 @@ export const shared = defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     outline: 'deep',
 
-    socialLinks: [{ icon: 'discord', link: 'https://discord.gg/em8phdkMsz' }],
+    socialLinks: [
+      {
+        icon: {
+          svg: gitlabIcon,
+        },
+        link: 'https://gitlab.dit.htwk-leipzig.de/lennart.yaguboglu/htwk-linktree',
+      },
+      { icon: 'discord', link: 'https://discord.gg/em8phdkMsz' },
+    ],
   },
   vite: {
     resolve: {
