@@ -12,6 +12,28 @@ const vpn: Website[] = [
       },
     ],
   },
+  // {
+  //   id: 'itszservice',
+  //   header: 'ITSZ Service Portal',
+  //   body: `No data.`,
+  //   links: [
+  //     {
+  //       text: 'Webseite',
+  //       link: 'https://servicedesk.htwk-leipzig.de/otrs/customer.pl',
+  //     },
+  //   ],
+  // },
+  {
+    id: 'forms',
+    header: 'Formulare',
+    body: `Transponderanträge.`,
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://formulare.htwk-leipzig.de/',
+      },
+    ],
+  },
 ];
 
 export default vpn;
