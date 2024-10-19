@@ -26,7 +26,6 @@ const userData = useLocalStorage<{ favourites: string[]; customSites: Website[] 
   customSites: [],
 });
 
-// FIXME: Only the first statement is executed, not both -> use one single localstorage property for both items ( {favourites: [], customEntries: []} )
 function removeSite(siteId: string) {
   const newFavourites = userData.value.favourites.filter((id) => id !== siteId);
   const newCustomSites = userData.value.customSites.filter(({ id }) => id !== siteId);
