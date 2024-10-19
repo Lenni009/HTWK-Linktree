@@ -35,6 +35,17 @@ const websites: Website[] = [
     ],
   },
   {
+    id: 'nextcloud',
+    header: 'NextCloud',
+    body: '10GB online Cloudspeicher, von überall aus erreichbar. Ermöglicht auch die Zusammenarbeit in Echtzeit an denselben Dokumenten.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://cloud.imn.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
     id: 'library',
     header: 'Bibliothek',
     body: 'Webseite der Hochschulbibliothek. Katalog, Raumbuchung, Medien-/Bilddatenbank.',
