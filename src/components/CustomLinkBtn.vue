@@ -207,7 +207,6 @@ function removeLink(link: Link) {
   margin-block-start: 1rem;
 
   button {
-    margin-block-end: 0;
     flex: 1;
   }
 }
