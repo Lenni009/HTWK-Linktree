@@ -24,3 +24,8 @@ html {
 .font-weight-bold {
   --pico-font-weight: bold;
 }
+
+// this is hacky, but it works. Source: https://stackoverflow.com/questions/22627458/how-to-add-class-in-image-markdown-in-ghost
+.dark img[src$="#fsr-logo"] {
+  filter: invert(1);
+}
