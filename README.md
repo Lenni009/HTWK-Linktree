@@ -19,3 +19,9 @@ npm run dev
 ```sh
 npm run build
 ```
+
+## Special Thanks
+
+Big thanks to the Fachschaftsrat Informatik & Medien for hosting the app on their servers!
+
+[![Logo des Fachschaftsrats Informatik und Medien](./src/assets/Logo_FSRIM_Transparent.png)](https://fsrim.htwk-leipzig.de/der-fachschaftsrat)
