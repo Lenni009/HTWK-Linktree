@@ -58,13 +58,15 @@ function removeLink(link: Link) {
 </script>
 
 <template>
-  <button
-    class="dialog-btn"
-    title="Add Link"
-    @click="openModal"
-  >
-    +
-  </button>
+  <div class="dialog-btn-wrapper">
+    <button
+      class="dialog-btn"
+      title="Add Link"
+      @click="openModal"
+    >
+      +
+    </button>
+  </div>
   <dialog
     ref="customLinkModal"
     @click.self="closeModal"
@@ -156,12 +158,16 @@ function removeLink(link: Link) {
 </template>
 
 <style scoped lang="scss">
-.dialog-btn {
-  border-radius: 50%;
+.dialog-btn-wrapper {
   aspect-ratio: 1;
   display: flex;
-  justify-content: center;
-  align-items: center;
+
+  .dialog-btn {
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 }
 
 .add-link-btn {
