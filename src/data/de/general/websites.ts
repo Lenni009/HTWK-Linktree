@@ -68,6 +68,17 @@ const websites: Website[] = [
     ],
   },
   {
+    id: 'modulux',
+    header: 'Modulux',
+    body: 'Liste alle Module eines Studiengangs. Beinhaltet SWS, ECTS, die Dozierenden, den erwarteten Workload, Lehrinhalte und viele weitere Informationen.',
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://modulux.htwk-leipzig.de',
+      },
+    ],
+  },
+  {
     id: 'idm',
     header: 'Identitätsmanagement',
     body: `Portal zum Einsehen und Ändern der Nutzerdaten (z. B. Passwort). Die HTWK Card lässt sich auch hierüber sperren.

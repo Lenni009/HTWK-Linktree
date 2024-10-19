@@ -68,6 +68,17 @@ const websites: Website[] = [
     ],
   },
   {
+    id: 'modulux',
+    header: 'Modulux',
+    body: 'List of all modules of a study course. Contains SWS, ECTS, the lecturer(s), the expected Workload, contents of teaching and a lot of additional information.',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://modulux.htwk-leipzig.de',
+      },
+    ],
+  },
+  {
     id: 'idm',
     header: 'Identity Management',
     body: `Portal for viewing and changing your user data (i. e. password). The HTWK Card can also be locked here.
