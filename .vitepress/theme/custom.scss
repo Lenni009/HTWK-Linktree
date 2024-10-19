@@ -26,6 +26,12 @@ html {
 }
 
 // this is hacky, but it works. Source: https://stackoverflow.com/questions/22627458/how-to-add-class-in-image-markdown-in-ghost
-.dark img[src$="#fsr-logo"] {
-  filter: invert(1);
+p:has(img[src$='#fsr-logo']) {
+  max-width: 600px;
+  display: block;
+  margin-inline: auto;
+
+  .dark & {
+    filter: invert(1);
+  }
 }
