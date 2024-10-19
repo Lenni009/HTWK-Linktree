@@ -26,7 +26,7 @@ const vpn: Website[] = [
   {
     id: 'forms',
     header: 'Formulare',
-    body: `Transponderanträge.`,
+    body: `Digitale Beantragung und Verwaltung für Transponder und Schlüssel.`,
     links: [
       {
         text: 'Webseite',
