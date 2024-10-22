@@ -2,17 +2,6 @@ import type { Website } from '@/types/card';
 
 const vpn: Website[] = [
   {
-    id: 'hardwarelab',
-    header: 'Hardwarelabor',
-    body: `Einführung, Raumbuchung und Medienserver des Hardwarelabors. Beinhaltet außerdem Dokumentation zu vergangenen Projekten.`,
-    links: [
-      {
-        text: 'Webseite',
-        link: 'https://hardwarelabor.imn.htwk-leipzig.de/',
-      },
-    ],
-  },
-  {
     id: 'itszservice',
     header: 'ITSZ Service Portal',
     body: `IT Ticket System.`,
@@ -31,6 +20,17 @@ const vpn: Website[] = [
       {
         text: 'Webseite',
         link: 'https://formulare.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
+    id: 'hardwarelab',
+    header: 'Hardwarelabor',
+    body: `Einführung, Raumbuchung und Medienserver des Hardwarelabors. Beinhaltet außerdem Dokumentation zu vergangenen Projekten.`,
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://hardwarelabor.imn.htwk-leipzig.de/',
       },
     ],
   },
