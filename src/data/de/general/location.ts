@@ -9,8 +9,8 @@ const locations: Website[] = [
     Wird von Studierenden entwickelt.`,
     links: [
       {
-        text: 'GitHub',
-        link: 'https://github.com/BenediktBeigang/HTWKarte',
+        text: 'GitLab',
+        link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/htwkarte',
       },
       {
         text: 'Webseite',
