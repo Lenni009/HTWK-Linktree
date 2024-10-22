@@ -12,18 +12,17 @@ const vpn: Website[] = [
       },
     ],
   },
-  // TODO: research what exactly can be done on the ITSZ Service Portal and add those details
-  // {
-  //   id: 'itszservice',
-  //   header: 'ITSZ Service Portal',
-  //   body: `No data.`,
-  //   links: [
-  //     {
-  //       text: 'Website',
-  //       link: 'https://servicedesk.htwk-leipzig.de/otrs/customer.pl',
-  //     },
-  //   ],
-  // },
+  {
+    id: 'itszservice',
+    header: 'ITSZ Service Portal',
+    body: `IT ticket system.`,
+    links: [
+      {
+        text: 'Website',
+        link: 'https://servicedesk.htwk-leipzig.de/otrs/customer.pl',
+      },
+    ],
+  },
   {
     id: 'forms',
     header: 'Forms',

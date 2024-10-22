@@ -12,17 +12,17 @@ const vpn: Website[] = [
       },
     ],
   },
-  // {
-  //   id: 'itszservice',
-  //   header: 'ITSZ Service Portal',
-  //   body: `No data.`,
-  //   links: [
-  //     {
-  //       text: 'Webseite',
-  //       link: 'https://servicedesk.htwk-leipzig.de/otrs/customer.pl',
-  //     },
-  //   ],
-  // },
+  {
+    id: 'itszservice',
+    header: 'ITSZ Service Portal',
+    body: `IT Ticket System.`,
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://servicedesk.htwk-leipzig.de/otrs/customer.pl',
+      },
+    ],
+  },
   {
     id: 'forms',
     header: 'Formulare',
