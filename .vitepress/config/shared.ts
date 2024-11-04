@@ -1,6 +1,5 @@
 import { defineConfig } from 'vitepress';
 import { fileURLToPath } from 'node:url';
-import { gitlabIcon } from '../../src/assets/gitlab';
 
 // https://vitepress.dev/reference/site-config
 export const shared = defineConfig({
@@ -23,9 +22,7 @@ export const shared = defineConfig({
 
     socialLinks: [
       {
-        icon: {
-          svg: gitlabIcon,
-        },
+        icon: 'gitlab',
         link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/htwk-linktree',
       },
       { icon: 'discord', link: 'https://discord.gg/em8phdkMsz' },
