@@ -13,7 +13,7 @@ Lennart Yaguboglu
 
 - Email: [lennart.yaguboglu@stud.htwk-leipzig.de](mailto:lennart.yaguboglu@stud.htwk-leipzig.de)
 - Discord: [HTWK Software Discord Server (Lenni)](https://discord.gg/Z3gcuy7ZB5)
-- GitLab: [GitLab Repository](https://gitlab.dit.htwk-leipzig.de/lennart.yaguboglu/htwk-linktree)
+- GitLab: [GitLab Repository](https://gitlab.dit.htwk-leipzig.de/htwk-software/htwk-linktree)
 
 ## Disclaimer
 

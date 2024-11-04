@@ -26,7 +26,7 @@ export const shared = defineConfig({
         icon: {
           svg: gitlabIcon,
         },
-        link: 'https://gitlab.dit.htwk-leipzig.de/lennart.yaguboglu/htwk-linktree',
+        link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/htwk-linktree',
       },
       { icon: 'discord', link: 'https://discord.gg/em8phdkMsz' },
     ],
