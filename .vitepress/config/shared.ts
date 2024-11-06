@@ -14,7 +14,7 @@ export const shared = defineConfig({
     },
   },
   sitemap: {
-    hostname: 'https://htwk-linktree.pages.dev/',
+    hostname: `https://${process.env.PROJECT_URL || 'https://htwk-leipzig.de'}/`,
   },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
