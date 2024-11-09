@@ -1,0 +1,8 @@
+apiVersion: v2
+name: htwk-linktree
+description: The Helm chart for the HTWK-Linktree
+version: 0.0.1
+appVersion: "0.0.1"
+
+type: application
+
