@@ -25,5 +25,8 @@ FROM bitnami/nginx:1.25 AS prod
 # Copy built files from the build stage
 COPY --from=build /app/.vitepress/dist /app
 
+# Copy nginx configuration
+COPY nginx.conf /opt/bitnami/nginx/conf/nginx.conf
+
 # Expose port 8080
 EXPOSE 8080
