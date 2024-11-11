@@ -27,6 +27,17 @@ const groups: Website[] = [
       },
     ],
   },
+  {
+    id: 'studinitiatives',
+    header: 'Student Initiatives',
+    body: 'Groups similar to the university groups, but not officially recognised by the student council.',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://www.htwk-leipzig.de/leben/studentische-initiativen',
+      },
+    ],
+  },
 ];
 
 export default groups;
