@@ -29,6 +29,10 @@ export const de = defineConfig({
               link: '/schedule',
             },
             {
+              text: 'KI',
+              link: '/ai',
+            },
+            {
               text: 'VPN',
               link: '/vpn',
             },
