@@ -23,6 +23,17 @@ const cs: Website[] = [
       },
     ],
   },
+  {
+    id: 'imngitlab',
+    header: 'IMN GitLab',
+    body: 'GitLab instance of the IM faculty. Mostly used by older projects. New projects should be hosted on the DIT GitLab (link above).',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://git.imn.htwk-leipzig.de/',
+      },
+    ],
+  },
 ];
 
 export default cs;
