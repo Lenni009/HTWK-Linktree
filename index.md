@@ -24,3 +24,5 @@ import LinkSearch from '/src/components/LinkSearch.vue';
 <hr>
 
 <LinkSearch />
+
+[![Fachschaftsrat Informatik und Medien Logo](./src/assets/Logo_FSRIM_Transparent.png#fsr-logo)](https://fsrim.htwk-leipzig.de/der-fachschaftsrat)
