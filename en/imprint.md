@@ -21,4 +21,4 @@ The contents of the HTWK Linktree have been compiled with the utmost care. Howev
 
 If you want to improve the contents of this website, you can create a merge request on GitLab or fill out the [HTWK Linktree new page](https://forms.gle/YP2f5McjCNdSzZED6) form.
 
-[![Fachschaftsrat Informatik und Medien Logo](./src/assets/Logo_FSRIM_Transparent.png#fsr-logo)](https://fsrim.htwk-leipzig.de/der-fachschaftsrat)
+[![Fachschaftsrat Informatik und Medien Logo](../src/assets/Logo_FSRIM_Transparent.png#fsr-logo)](https://fsrim.htwk-leipzig.de/der-fachschaftsrat)
