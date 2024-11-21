@@ -2,6 +2,17 @@ import type { Website } from '@/types/card';
 
 const aiTools: Website[] = [
   {
+    id: 'hawki',
+    header: 'HAWKI',
+    body: `KI Chat-Plattform der HTWK für diverse Large Language KI Modelle.`,
+    links: [
+      {
+        text: 'Webseite',
+        link: 'https://hawki.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
     id: 'chatai',
     header: 'Chat AI',
     body: `Lokaler KI Chat Service für Deutsche Studierende der als Grundlage für die HAWKI der HTWK dient.`,
@@ -20,17 +31,6 @@ const aiTools: Website[] = [
       {
         text: 'Webseite',
         link: 'https://voice-ai.academiccloud.de/',
-      },
-    ],
-  },
-  {
-    id: 'hawki',
-    header: 'HAWKI',
-    body: `KI Chat-Plattform der HTWK für diverse Large Language KI Modelle.`,
-    links: [
-      {
-        text: 'Webseite',
-        link: 'https://hawki.htwk-leipzig.de/',
       },
     ],
   },
