@@ -6,7 +6,7 @@ replicaCount: 2
 
 image:
   repository: "PLACEHOLDER"
-  pullPolicy: IfNotPresent
+  pullPolicy: Always
   tag: "latest"
 
 service:
