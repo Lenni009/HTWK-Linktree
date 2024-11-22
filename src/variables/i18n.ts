@@ -28,7 +28,7 @@ export const i18n: LocData = {
     customHeader: 'Custom Sites',
     otherHeader: 'All Sites',
     noResults: 'No results',
-    noFavourites: 'No favourites marked yet',
+    noFavourites: 'No favourites marked',
     noCustoms: 'No custom sites added',
     addFav: 'Mark as Favourite',
     removeFav: 'Remove from Favourites',
