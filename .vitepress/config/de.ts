@@ -55,6 +55,39 @@ export const de = defineConfig({
           ],
         },
         {
+          text: 'SSV',
+          items: [
+            {
+              text: 'StuRa',
+              link: '/stura',
+            },
+            {
+              text: 'FSR AS',
+              link: '/as',
+            },
+            {
+              text: 'FSR Bau',
+              link: '/bau',
+            },
+            {
+              text: 'FSR DIT',
+              link: '/dit',
+            },
+            {
+              text: 'FSR IM',
+              link: '/im',
+            },
+            {
+              text: 'FSR ING',
+              link: '/ing',
+            },
+            {
+              text: 'FSR WW',
+              link: '/wiwi',
+            },
+          ],
+        },
+        {
           text: 'Andere',
           link: '/other/',
         },
