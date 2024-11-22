@@ -26,7 +26,7 @@ html {
 }
 
 // this is hacky, but it works. Source: https://stackoverflow.com/questions/22627458/how-to-add-class-in-image-markdown-in-ghost
-p:has(img[src$='#fsr-logo']) {
+img[src$='#fsr-logo'] {
   max-width: 600px;
   display: block;
   margin-inline: auto;
