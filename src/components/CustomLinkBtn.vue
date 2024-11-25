@@ -5,6 +5,13 @@ import type { UserLocalStorage } from '@/types/localStorage';
 import { idKey, rawUserObj, userKey } from '@/variables/localStorage';
 import { useLocalStorage } from '@vueuse/core';
 import { ref } from 'vue';
+import { useBreakpoints } from '@vueuse/core';
+
+const breakpoints = useBreakpoints({
+  tablet: 600,
+});
+
+const activeBreakpoint = breakpoints.active();
 
 const { i18n } = useI18n();
 
@@ -99,7 +106,10 @@ function removeLink(link: Link) {
           v-model.trim="linkBody"
           :placeholder="i18n.linkBodyPlaceholder"
         ></textarea>
-        <fieldset role="group">
+        <fieldset
+          :role="activeBreakpoint === 'tablet' ? 'group' : undefined"
+          class="link-data-input"
+        >
           <input
             v-model.trim="linkText"
             :placeholder="i18n.linkTextPlaceholder"
@@ -199,6 +209,12 @@ function removeLink(link: Link) {
       }
     }
   }
+}
+
+.link-data-input:not([role]) {
+  border: 1px solid var(--pico-primary-border);
+  border-radius: var(--pico-border-radius);
+  padding: 1rem;
 }
 
 .confirm-options {
