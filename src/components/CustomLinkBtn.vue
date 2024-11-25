@@ -3,9 +3,8 @@ import { useI18n } from '@/composables/useI18n';
 import type { Link, Website } from '@/types/card';
 import type { UserLocalStorage } from '@/types/localStorage';
 import { idKey, rawUserObj, userKey } from '@/variables/localStorage';
-import { useLocalStorage } from '@vueuse/core';
+import { useLocalStorage, useBreakpoints } from '@vueuse/core';
 import { ref } from 'vue';
-import { useBreakpoints } from '@vueuse/core';
 
 const breakpoints = useBreakpoints({
   tablet: 600,
