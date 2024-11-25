@@ -1,5 +1,7 @@
 import type { Website } from '@/types/card';
 
+// TODO: make link for protocols dynamic to adjust automatically to new semester
+
 const fsrim: Website[] = [
   {
     id: 'fsrimweb',
@@ -19,7 +21,7 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Webseite',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just an offline guess
+        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge',
       },
     ],
   },
@@ -30,7 +32,7 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Webseite',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just copy-paste from above
+        link: 'https://fsrim.htwk-leipzig.de/sitzungsprotokolle/fsr-im-2223-1-1',
       },
     ],
   },
@@ -41,7 +43,7 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Webseite',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just copy-paste from above
+        link: 'http://www.instagram.com/fsr_informatik_medien',
       },
     ],
   },
@@ -52,11 +54,10 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Einladung',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just copy-paste from above
+        link: 'https://discord.gg/FHpc2Gu',
       },
     ],
   },
-  // TODO: are there more social media accounts? WhatsApp might have been deleted.
 ];
 
 export default fsrim;

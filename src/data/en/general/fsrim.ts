@@ -19,7 +19,7 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Website',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just an offline guess
+        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge',
       },
     ],
   },
@@ -30,7 +30,7 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Website',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just copy-paste from above
+        link: 'https://fsrim.htwk-leipzig.de/sitzungsprotokolle/fsr-im-2223-1-1',
       },
     ],
   },
@@ -41,7 +41,7 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Website',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just copy-paste from above
+        link: 'http://www.instagram.com/fsr_informatik_medien',
       },
     ],
   },
@@ -51,12 +51,11 @@ const fsrim: Website[] = [
     body: `Discord Server for students of the Informatik & Medien faculty.`,
     links: [
       {
-        text: 'Website',
-        link: 'https://fsrim.htwk-leipzig.de/raumzugaenge', // TODO: get the proper link, this is just copy-paste from above
+        text: 'Invite',
+        link: 'https://discord.gg/FHpc2Gu',
       },
     ],
   },
-  // TODO: are there more social media accounts? WhatsApp might have been deleted.
 ];
 
 export default fsrim;
