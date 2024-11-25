@@ -53,7 +53,7 @@ const socialMedia: Website[] = [
     Verification is done with the HTWK e-mail address.`,
     links: [
       {
-        text: 'Einladung',
+        text: 'Invite',
         link: 'https://discord.gg/em8phdkMsz',
       },
     ],
