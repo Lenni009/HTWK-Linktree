@@ -6,6 +6,8 @@ const schedule: Website[] = [
     header: 'HTWKalender',
     body: `App um individuelle Kalender zu erstellen und in andere Kalendersoftware importieren zu können.
 
+    Bietet außerdem einen Raumbelegungsplan und zeigt verfügbare Räume für einen bestimmten Zeitraum an.
+
     Wird von Studierenden entwickelt.`,
     links: [
       {

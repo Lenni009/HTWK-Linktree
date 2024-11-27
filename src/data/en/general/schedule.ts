@@ -6,6 +6,8 @@ const schedule: Website[] = [
     header: 'HTWKalender',
     body: `App to create individual calendars and import them into other calendar software.
 
+    Also offers a room occupancy plan and shows available rooms for a specified timeframe.
+
     Developed by students.`,
     links: [
       {
