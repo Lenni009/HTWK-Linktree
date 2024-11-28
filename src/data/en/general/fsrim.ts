@@ -1,3 +1,4 @@
+import { imTimestamps } from '@/helpers/years';
 import type { Website } from '@/types/card';
 
 const fsrim: Website[] = [
@@ -30,7 +31,7 @@ const fsrim: Website[] = [
     links: [
       {
         text: 'Website',
-        link: 'https://fsrim.htwk-leipzig.de/sitzungsprotokolle/fsr-im-2223-1-1',
+        link: `https://fsrim.htwk-leipzig.de/sitzungsprotokolle/fsr-im-${imTimestamps()}`,
       },
     ],
   },
