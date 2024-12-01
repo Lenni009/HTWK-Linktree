@@ -10,7 +10,7 @@ Die Link-Favoriten sowie die Sortierung der Einträge werden lokal auf dem Gerä
 
 ### Hosting
 
-Diese App wird von den Servern des Fachschaftsrats Informatik & Medien der HTWK Leipzig gehostet. Es werden bestimmte technische Daten (z.B. IP-Adressen) zur Bereitstellung und Absicherung der App verarbeitet.
+Diese App wird von den Servern des Fachschaftsrats Informatik & Medien der HTWK Leipzig gehostet. Es werden bestimmte technische Daten (z. B. IP-Adressen) zur Bereitstellung und Absicherung der App verarbeitet.
 
 ### Ihre Rechte
 
