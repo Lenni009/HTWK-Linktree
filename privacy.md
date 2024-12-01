@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten des HTWK Linktrees. Die App wird als privates Projekt betrieben und speichert oder verarbeitet keine Nutzerdaten. Das Hosting erfolgt über Cloudflare.
+Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten des HTWK Linktrees. Die App wird als privates Projekt betrieben und speichert oder verarbeitet keine Nutzerdaten. Das Hosting erfolgt über die Server des Fachschaftsrats Informatik & Medien der HTWK Leipzig.
 
 ## Erhebung und Speicherung personenbezogener Daten sowie Art und Zweck von deren Verwendung
 
@@ -10,7 +10,7 @@ Die Link-Favoriten sowie die Sortierung der Einträge werden lokal auf dem Gerä
 
 ### Hosting
 
-Diese App wird von Cloudflare gehostet. Cloudflare verarbeitet bestimmte technische Daten (z.B. IP-Adressen) zur Bereitstellung und Absicherung der App. Weitere Informationen finden Sie in der [Datenschutzrichtlinie](https://www.cloudflare.com/de-de/trust-hub/gdpr/) von Cloudflare.
+Diese App wird von den Servern des Fachschaftsrats Informatik & Medien der HTWK Leipzig gehostet. Es werden bestimmte technische Daten (z.B. IP-Adressen) zur Bereitstellung und Absicherung der App verarbeitet.
 
 ### Ihre Rechte
 
