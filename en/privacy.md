@@ -1,6 +1,6 @@
 # Privacy Policy
 
-This privacy policy informs you about the type, scope and purpose of the collection and use of personal data by HTWK Linktree. The app is a private project and does not save or process and user data. The hosting is done via Cloudflare.
+This privacy policy informs you about the type, scope and purpose of the collection and use of personal data by HTWK Linktree. The app is a private project and does not save or process and user data. The hosting is done via the servers of the Fachschaftsrat Informatik & Medien of the HTWK Leipzig.
 
 ## Collection and Storage of Personal Data and the Purpose of Its Use
 
@@ -10,7 +10,7 @@ The favourite links and the sorting order of the links are saved and processed l
 
 ### Hosting
 
-This app is hosted by Cloudflare. Cloudflare processes certain technical data (e.g. IP addresses) to provide and secure the app. You can find further information in Cloudflare's [privacy policy](https://www.cloudflare.com/trust-hub/gdpr/).
+This app is hosted by the servers of the Fachschaftsrat Informatik & Medien of the HTWK Leipzig. Certain technical data (e.g. IP addresses) are processed to provide and secure the app.
 
 ### Your Rights
 
