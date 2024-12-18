@@ -6,6 +6,8 @@ const locations: Website[] = [
     header: 'HTWKarte',
     body: `Interaktive Karte der Gebäude und Räume des südlichen Hochschulcampus mit Rauminfos und Kontaktdaten.
 
+    Beinhaltet außerdem Infos zu Kontaktpersonen für bestimmte Räume.
+
     Wird von Studierenden entwickelt.`,
     links: [
       {

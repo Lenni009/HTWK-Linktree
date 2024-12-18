@@ -6,6 +6,8 @@ const locations: Website[] = [
     header: 'HTWKarte',
     body: `Interactive map of the buildings and rooms of the southern university campus, including room data and contact information.
 
+    Also contains information on contact people for specific rooms.
+
     Developed by students.`,
     links: [
       {
