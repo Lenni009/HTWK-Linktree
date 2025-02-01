@@ -4,7 +4,9 @@ const aiTools: Website[] = [
   {
     id: 'hawki',
     header: 'HAWKI',
-    body: `HTWK's AI chat platform for multiple large language AI models.`,
+    body: `HTWK's AI chat platform for multiple large language AI models.
+
+    Only accessible from the university network or via VPN.`,
     links: [
       {
         text: 'Website',
