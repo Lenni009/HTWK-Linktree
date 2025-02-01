@@ -17,7 +17,7 @@ const aiTools: Website[] = [
   {
     id: 'chatai',
     header: 'Chat AI',
-    body: `Local AI chat service for German students, serving as the base for the HTWK's HAWKI.`,
+    body: `Local AI chat service for students, serving as the base for the HTWK's HAWKI.`,
     links: [
       {
         text: 'Webseite',
