@@ -24,6 +24,17 @@ const cs: Website[] = [
     ],
   },
   {
+    id: 'sonarqube',
+    header: 'SonarQube',
+    body: 'Linter and Tool for static analysis. Primarily used for the software project, but can also be used in private projects.',
+    links: [
+      {
+        text: 'Website',
+        link: 'https://sqube.imn.htwk-leipzig.de/',
+      },
+    ],
+  },
+  {
     id: 'imngitlab',
     header: 'IMN GitLab',
     body: 'GitLab instance of the IM faculty. Mostly used by older projects. New projects should be hosted on the DIT GitLab (link above).',
