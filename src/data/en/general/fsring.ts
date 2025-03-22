@@ -4,7 +4,7 @@ const fsring: Website[] = [
   {
     id: 'fsringweb',
     header: 'FSR ING Website',
-    body: `Main website of the FSR ING.`,
+    body: `Website of the FSR ING.`,
     links: [
       {
         text: 'Website',

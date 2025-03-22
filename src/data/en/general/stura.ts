@@ -4,7 +4,7 @@ const stura: Website[] = [
   {
     id: 'sturaweb',
     header: 'StuRa Website',
-    body: `Main website of the StuRa.`,
+    body: `Website of the StuRa.`,
     links: [
       {
         text: 'Website',

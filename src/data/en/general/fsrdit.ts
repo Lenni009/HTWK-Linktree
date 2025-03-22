@@ -4,7 +4,7 @@ const fsrdit: Website[] = [
   {
     id: 'fsrditweb',
     header: 'FSR DIT Website',
-    body: `Main website of the FSR DIT.`,
+    body: `Website of the FSR DIT.`,
     links: [
       {
         text: 'Website',

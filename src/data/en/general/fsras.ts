@@ -4,7 +4,7 @@ const fsras: Website[] = [
   {
     id: 'fsrasweb',
     header: 'FSR AS Website',
-    body: `Main website of the FSR AS.`,
+    body: `Website of the FSR AS.`,
     links: [
       {
         text: 'Website',

@@ -4,7 +4,7 @@ const fsrww: Website[] = [
   {
     id: 'fsrwwweb',
     header: 'FSR WW Website',
-    body: `Main website of the FSR WW.`,
+    body: `Website of the FSR WW.`,
     links: [
       {
         text: 'Website',

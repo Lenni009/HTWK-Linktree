@@ -5,7 +5,7 @@ const fsrim: Website[] = [
   {
     id: 'fsrimweb',
     header: 'FSR IM Website',
-    body: `Main website of the FSR IM.`,
+    body: `Website of the FSR IM.`,
     links: [
       {
         text: 'Website',
