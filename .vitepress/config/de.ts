@@ -29,6 +29,10 @@ export const de = defineConfig({
               link: '/schedule',
             },
             {
+              text: 'Bibliothek',
+              link: '/library',
+            },
+            {
               text: 'KI',
               link: '/ai',
             },

@@ -26,12 +26,6 @@ const websites: Website[] = [
     links: [{ text: 'Webseite', link: 'https://cloud.imn.htwk-leipzig.de/' }],
   },
   {
-    id: 'library',
-    header: 'Bibliothek',
-    body: 'Webseite der Hochschulbibliothek. Katalog, Raumbuchung, Medien-/Bilddatenbank.',
-    links: [{ text: 'Webseite', link: 'https://bibliothek.htwk-leipzig.de/' }],
-  },
-  {
     id: 'gigamove',
     header: 'GigaMove',
     body: 'Filesharing Dienst für Datein bis zu 100GB.',
