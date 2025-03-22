@@ -5,6 +5,6 @@ import fsrim from '../../src/data/en/general/fsrim';
 
 # FSR Informatik & Medien
 
-Webseites and Social Media of the Fachschaftsrat Informatik & Medien
+Websites and Social Media of the Fachschaftsrat Informatik & Medien
 
 <CardList :sites="fsrim" />
