@@ -70,6 +70,12 @@ const websites: Website[] = [
     links: [{ text: 'Website', link: 'https://www.htwk-leipzig.de/en/intern/an-abmelden' }],
   },
   {
+    id: 'mailinglists',
+    header: 'Mailinglists',
+    body: 'Management for E-Mail lists. You can manage your E-Mail subscriptions and create new lists.',
+    links: [{ text: 'Website', link: 'https://lists.htwk-leipzig.de/' }],
+  },
+  {
     id: 'wifi',
     header: 'Wi-Fi',
     body: 'Guide for connecting to the university wi-fi network.',

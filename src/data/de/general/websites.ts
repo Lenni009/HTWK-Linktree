@@ -70,6 +70,12 @@ const websites: Website[] = [
     links: [{ text: 'Webseite', link: 'https://www.htwk-leipzig.de/intern/an-abmelden' }],
   },
   {
+    id: 'mailinglists',
+    header: 'Mailinglisten',
+    body: 'Verwaltung von E-Mail Listen. Du kannst deine eigenen E-Mail-Abos verwalten und neue Listen erstellen.',
+    links: [{ text: 'Website', link: 'https://lists.htwk-leipzig.de/' }],
+  },
+  {
     id: 'wifi',
     header: 'WLAN',
     body: 'Anleitung zum Verbinden mit dem HTWK WLAN Netzwerk.',
