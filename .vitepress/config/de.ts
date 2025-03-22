@@ -62,34 +62,34 @@ export const de = defineConfig({
           text: 'SSV',
           base: '/general',
           items: [
-            // {
-            //   text: 'StuRa',
-            //   link: '/stura',
-            // },
-            // {
-            //   text: 'FSR AS',
-            //   link: '/fsras',
-            // },
-            // {
-            //   text: 'FSR Bau',
-            //   link: '/fsrbau',
-            // },
-            // {
-            //   text: 'FSR DIT',
-            //   link: '/fsrdit',
-            // },
+            {
+              text: 'StuRa',
+              link: '/stura',
+            },
+            {
+              text: 'FSR AS',
+              link: '/fsras',
+            },
+            {
+              text: 'FSR Bau',
+              link: '/fsrbau',
+            },
+            {
+              text: 'FSR DIT',
+              link: '/fsrdit',
+            },
             {
               text: 'FSR IM',
               link: '/fsrim',
             },
-            // {
-            //   text: 'FSR ING',
-            //   link: '/fsring',
-            // },
-            // {
-            //   text: 'FSR WW',
-            //   link: '/fsrww',
-            // },
+            {
+              text: 'FSR ING',
+              link: '/fsring',
+            },
+            {
+              text: 'FSR WW',
+              link: '/fsrww',
+            },
           ],
         },
         {
