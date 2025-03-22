@@ -67,7 +67,13 @@ const websites: Website[] = [
     id: 'mailinglists',
     header: 'Mailinglisten',
     body: 'Verwaltung von E-Mail Listen. Du kannst deine eigenen E-Mail-Abos verwalten und neue Listen erstellen.',
-    links: [{ text: 'Website', link: 'https://lists.htwk-leipzig.de/' }],
+    links: [{ text: 'Webseite', link: 'https://lists.htwk-leipzig.de/' }],
+  },
+  {
+    id: 'studiumgenerale',
+    header: 'Studium Generale',
+    body: 'Übersicht über Möglichkeiten zum Studium Generale.',
+    links: [{ text: 'Webseite', link: 'https://hochschulkolleg.de/stg/katalogimport.php' }],
   },
   {
     id: 'wifi',

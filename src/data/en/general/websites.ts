@@ -70,6 +70,12 @@ const websites: Website[] = [
     links: [{ text: 'Website', link: 'https://lists.htwk-leipzig.de/' }],
   },
   {
+    id: 'studiumgenerale',
+    header: 'Studium Generale',
+    body: 'Overview over possibilities for the Studium Generale.',
+    links: [{ text: 'Website', link: 'https://hochschulkolleg.de/stg/katalogimport.php' }],
+  },
+  {
     id: 'wifi',
     header: 'Wi-Fi',
     body: 'Guide for connecting to the university wi-fi network.',
