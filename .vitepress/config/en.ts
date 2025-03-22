@@ -33,7 +33,7 @@ export const en = defineConfig({
               link: '/library',
             },
             {
-              text: 'KI',
+              text: 'AI',
               link: '/ai',
             },
             {
