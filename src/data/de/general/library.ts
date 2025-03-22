@@ -13,7 +13,10 @@ const library: Website[] = [
     body: `Teile deinen Sitzplatz mit anderen.
 
     Für die Bibliothek der HTWK Leipzig sowie der Uni-Leipzig Bibliotheken Recht I und Recht II.`,
-    links: [{ text: 'Webseite', link: 'https://biblimap.foxicle.de/' }],
+    links: [
+      { text: 'GitHub', link: 'https://github.com/MineErich/biblimap' },
+      { text: 'Webseite', link: 'https://biblimap.foxicle.de/' },
+    ],
   },
 ];
 
