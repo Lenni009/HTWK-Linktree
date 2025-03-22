@@ -16,7 +16,7 @@ const schedule: Website[] = [
       },
       {
         text: 'Website',
-        link: 'https://cal.htwk-leipzig.de/',
+        link: 'https://cal.fsr.imn.htwk-leipzig.de/',
       },
     ],
   },
