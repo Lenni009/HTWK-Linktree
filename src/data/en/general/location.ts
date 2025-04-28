@@ -16,7 +16,7 @@ const locations: Website[] = [
       },
       {
         text: 'Website',
-        link: 'https://map.fsr.imn.htwk-leipzig.de/',
+        link: 'https://map.htwk-leipzig.de/',
       },
     ],
   },
