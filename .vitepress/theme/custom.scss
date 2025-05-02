@@ -2,6 +2,15 @@
   $parent-selector: '.pico'
 );
 
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src:
+    url('/src/assets/SourceSans3-Variable.ttf') format('truetype');
+}
+
 :root {
   --pico-color: inherit;
   --pico-h3-color: inherit;
@@ -9,6 +18,7 @@
   --pico-font-family: inherit;
   --vp-home-hero-image-background-image: radial-gradient(circle, #789cb6ab, rgba(65, 132, 180, 0.726));
   --vp-home-hero-image-filter: blur(44px);
+  --vp-font-family-base: 'Source Sans 3';
 }
 
 html {
