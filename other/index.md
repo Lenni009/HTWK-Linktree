@@ -5,7 +5,7 @@ import cs from '../src/data/de/studies/cs';
 
 # Studiengangs-spezifische Webseiten
 
-Falls dein Studiengang nicht gelistet ist oder du in deinem Studiengang etwas nutzt, das hier nicht gelistet ist, sagt bitte Bescheid: [HTWK Linktree neue Seite](https://forms.gle/YP2f5McjCNdSzZED6)
+Falls dein Studiengang nicht gelistet ist oder du in deinem Studiengang etwas nutzt, das hier nicht gelistet ist, sag bitte Bescheid: [HTWK Linktree neue Seite](https://forms.gle/YP2f5McjCNdSzZED6)
 
 <!-- ## Studiengänge
 
