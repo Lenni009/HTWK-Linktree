@@ -56,39 +56,9 @@ export const en = defineConfig({
               text: 'Social Media',
               link: '/social',
             },
-          ],
-        },
-        {
-          text: 'SSV',
-          base: '/en/general',
-          items: [
             {
-              text: 'StuRa',
-              link: '/stura',
-            },
-            {
-              text: 'FSR AS',
-              link: '/fsras',
-            },
-            {
-              text: 'FSR Bau',
-              link: '/fsrbau',
-            },
-            {
-              text: 'FSR DIT',
-              link: '/fsrdit',
-            },
-            {
-              text: 'FSR IM',
-              link: '/fsrim',
-            },
-            {
-              text: 'FSR ING',
-              link: '/fsring',
-            },
-            {
-              text: 'FSR WW',
-              link: '/fsrww',
+              text: 'SSV',
+              link: '/ssv',
             },
           ],
         },
