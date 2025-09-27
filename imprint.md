@@ -7,7 +7,7 @@ Fachschaftsrat Informatik & Medien<br>
 Postfach 30 11 66<br>
 04251 Leipzig
 
-## Verantwortlicher der Webseite
+## Für die Webseite verantwortliche Person
 
 Lennart Yaguboglu
 
