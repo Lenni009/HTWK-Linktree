@@ -8,7 +8,7 @@ const ssv: Website[] = [
     links: [
       {
         text: 'Website',
-        link: 'https://stura.htwk-leipzig.de/',
+        link: 'https://stura.htwk-leipzig.de/en/home',
       },
     ],
   },
