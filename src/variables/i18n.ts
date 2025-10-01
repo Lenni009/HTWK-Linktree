@@ -15,7 +15,7 @@ export const i18n: LocData = {
     confirmLinkButton: 'Hinzufügen',
     cancelLinkButton: 'Abbrechen',
     linkAddDisclaimer: {
-      main: ' Hier hinzugefügte Links sind nicht für Andere Sichtbar. Nutze dafür bitte das Formular:',
+      main: ' Hier hinzugefügte Links sind nicht für Andere sichtbar. Nutze dafür bitte das Formular:',
       form: 'Formular',
     },
     linkHeaderPlaceholder: 'Titel',
