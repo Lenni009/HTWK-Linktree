@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten des HTWK Linktrees. Die App wird als privates Projekt betrieben und speichert oder verarbeitet keine Nutzerdaten. Das Hosting erfolgt über die Server des Fachschaftsrats Informatik & Medien der HTWK Leipzig.
+Diese Datenschutzerklärung informiert Sie über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten des HTWK Linktrees. Die App speichert oder verarbeitet keine Nutzerdaten. Das Hosting erfolgt über die Server des Fachschaftsrats Informatik & Medien der HTWK Leipzig.
 
 ## Erhebung und Speicherung personenbezogener Daten sowie Art und Zweck von deren Verwendung
 
