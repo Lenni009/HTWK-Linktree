@@ -2,7 +2,7 @@
 import { rawUserObj, userKey } from '@/variables/localStorage';
 import { useElementHover, useLocalStorage } from '@vueuse/core';
 import { useData } from 'vitepress';
-import { ref, computed, watch } from 'vue';
+import { ref, computed, watch, useTemplateRef } from 'vue';
 import starYellow from '@/assets/star-yellow.svg';
 import starBlack from '@/assets/star-black.svg';
 import starWhite from '@/assets/star-white.svg';
@@ -28,7 +28,7 @@ watch(isFavourite, (newVal) => {
 
 watch(state, (newState) => (isFavourite.value = newState.favourites.includes(props.id)));
 
-const hoverElement = ref<HTMLButtonElement | null>(null);
+const hoverElement = useTemplateRef("hoverElement");
 
 const isHovered = useElementHover(hoverElement);
 

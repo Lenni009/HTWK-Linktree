@@ -4,7 +4,7 @@ import type { Link, Website } from '@/types/card';
 import type { UserLocalStorage } from '@/types/localStorage';
 import { idKey, rawUserObj, userKey } from '@/variables/localStorage';
 import { useLocalStorage, useBreakpoints } from '@vueuse/core';
-import { ref } from 'vue';
+import { ref, useTemplateRef } from 'vue';
 
 const breakpoints = useBreakpoints({
   tablet: 600,
@@ -14,7 +14,7 @@ const activeBreakpoint = breakpoints.active();
 
 const { i18n } = useI18n();
 
-const customLinkModal = ref<HTMLDialogElement | null>(null);
+const customLinkModal = useTemplateRef("customLinkModal");
 
 const openModal = () => customLinkModal.value?.showModal();
 const closeModal = () => customLinkModal.value?.close();

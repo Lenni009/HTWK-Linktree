@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useElementHover, useLocalStorage } from '@vueuse/core';
-import { ref, computed } from 'vue';
+import { ref, computed, useTemplateRef } from 'vue';
 import trashCan from '@/assets/trash_red.svg';
 import trashCanFilled from '@/assets/trash_red_fill.svg';
 import type { Website } from '@/types/card';
@@ -10,13 +10,13 @@ defineProps<{
   linkId: string;
 }>();
 
-const hoverElement = ref<HTMLButtonElement | null>(null);
+const hoverElement = useTemplateRef("hoverElement");
 
 const isHovered = useElementHover(hoverElement);
 
 const icon = computed(() => (isHovered.value ? trashCanFilled : trashCan));
 
-const confirmDeleteModal = ref<HTMLDialogElement | null>(null);
+const confirmDeleteModal = useTemplateRef("confirmDeleteModal");
 
 const openModal = () => confirmDeleteModal.value?.showModal();
 const closeModal = () => confirmDeleteModal.value?.close();
