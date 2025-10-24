@@ -25,7 +25,7 @@ const mensa: Website[] = [
       },
       {
         text: 'Webseite',
-        link: 'https://mensa.heylinus.de/',
+        link: 'https://mensa.fsr.imn.htwk-leipzig.de/',
       },
     ],
   },
