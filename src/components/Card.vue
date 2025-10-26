@@ -43,13 +43,16 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
           class="project-header"
         >
           <div class="header-left">
-            <component
-              :id="headingId"
-              :is="headingLevel"
-              class="heading"
-            >
-              {{ header }}
-            </component>
+            <!-- this <component> needs to be wrapped in <ClientOnly>, otherwise the build step fails -->
+            <ClientOnly>
+              <component
+                :id="headingId"
+                :is="headingLevel"
+                class="heading"
+              >
+                {{ header }}
+              </component>
+            </ClientOnly>
             <Star :id />
           </div>
           <p>

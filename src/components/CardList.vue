@@ -7,6 +7,13 @@ import { ref, computed, watchEffect } from 'vue';
 import { syncRefs, useLocalStorage } from '@vueuse/core';
 import { sortKey } from '@/variables/localStorage';
 import { mapIds } from '@/helpers/mapping';
+import { useTheme } from '@/composables/useTheme';
+
+const { theme } = useTheme();
+
+watchEffect(() => {
+  if (globalThis?.document) document.documentElement.dataset.theme = theme.value;
+});
 
 const props = defineProps<{
   sites: Website[];
