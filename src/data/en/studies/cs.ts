@@ -26,13 +26,11 @@ const cs: Website[] = [
   {
     id: 'sonarqube',
     header: 'SonarQube',
-    body: `Linter and Tool for static analysis. Primarily used for the software project, but can also be used in private projects.
-
-    Only accessible from the university network or via VPN.`,
+    body: `Linter and Tool for static analysis. Primarily used for the software project, but can also be used in private projects.`,
     links: [
       {
         text: 'Website',
-        link: 'https://sqube.imn.htwk-leipzig.de/',
+        link: 'https://sqube.fsr.imn.htwk-leipzig.de/',
       },
     ],
   },

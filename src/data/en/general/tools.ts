@@ -1,0 +1,30 @@
+import type { Website } from '@/types/card';
+
+const tools: Website[] = [
+  {
+    id: 'nextcloud',
+    header: 'NextCloud',
+    body: '10GB online cloud storage, accessible from everywhere. Also allows for real-time collaboration on the same documents.',
+    links: [{ text: 'Website', link: 'https://cloud.imn.htwk-leipzig.de/' }],
+  },
+  {
+    id: 'gigamove',
+    header: 'GigaMove',
+    body: 'Filesharing service for files up to 100GB.',
+    links: [{ text: 'Website', link: 'https://gigamove.rwth-aachen.de/en' }],
+  },
+  {
+    id: 'arsnova',
+    header: 'ARSnova',
+    body: 'Audience response system for creating surveys, quizzes, and Q&A sections.',
+    links: [{ text: 'Website', link: 'https://arsnova.imn.htwk-leipzig.de' }],
+  },
+  {
+    id: 'penpot',
+    header: 'Penpot',
+    body: 'Designtool for software applications.',
+    links: [{ text: 'Website', link: 'https://penpot.fsr.imn.htwk-leipzig.de' }],
+  },
+];
+
+export default tools;
