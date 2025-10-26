@@ -52,8 +52,8 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
               >
                 {{ header }}
               </component>
+              <Star :id />
             </ClientOnly>
-            <Star :id />
           </div>
           <p>
             <slot></slot>
@@ -64,11 +64,13 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
             v-if="isCustomLink"
             :link-id="id"
           />
-          <img
-            :src="activeDragIcon"
-            alt="Drag card"
-            class="handle"
-          />
+          <ClientOnly>
+            <img
+              :src="activeDragIcon"
+              alt="Drag card"
+              class="handle"
+            />
+          </ClientOnly>
         </div>
       </header>
       <div class="project-desc-wrapper">
