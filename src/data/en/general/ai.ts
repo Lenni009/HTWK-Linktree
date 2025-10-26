@@ -20,7 +20,7 @@ const aiTools: Website[] = [
     body: `Local AI chat service for students, serving as the base for the HTWK's HAWKI.`,
     links: [
       {
-        text: 'Webseite',
+        text: 'Website',
         link: 'https://chat-ai.academiccloud.de/',
       },
     ],
