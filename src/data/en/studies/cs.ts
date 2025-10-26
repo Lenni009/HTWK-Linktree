@@ -32,7 +32,7 @@ const cs: Website[] = [
     links: [
       {
         text: 'Website',
-        link: 'https://sqube.imn.htwk-leipzig.de/',
+        link: 'https://sqube.fsr.imn.htwk-leipzig.de/',
       },
     ],
   },
