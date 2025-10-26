@@ -1,5 +1,7 @@
 <template>
   <div class="pico">
-    <slot></slot>
+    <ClientOnly>
+      <slot></slot>
+    </ClientOnly>
   </div>
 </template>

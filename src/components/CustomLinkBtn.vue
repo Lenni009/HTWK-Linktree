@@ -105,30 +105,28 @@ function removeLink(link: Link) {
           v-model.trim="linkBody"
           :placeholder="i18n.linkBodyPlaceholder"
         ></textarea>
-        <ClientOnly>
-          <fieldset
-            :role="activeBreakpoint === 'tablet' ? 'group' : undefined"
-            class="link-data-input"
+        <fieldset
+          :role="activeBreakpoint === 'tablet' ? 'group' : undefined"
+          class="link-data-input"
+        >
+          <input
+            v-model.trim="linkText"
+            :placeholder="i18n.linkTextPlaceholder"
+            type="text"
+          />
+          <input
+            v-model.trim="linkUrl"
+            :placeholder="i18n.linkUrlPlaceholder"
+            type="url"
+          />
+          <button
+            :disabled="!linkUrl || !linkText"
+            class="add-link-btn"
+            @click="addLink"
           >
-            <input
-              v-model.trim="linkText"
-              :placeholder="i18n.linkTextPlaceholder"
-              type="text"
-            />
-            <input
-              v-model.trim="linkUrl"
-              :placeholder="i18n.linkUrlPlaceholder"
-              type="url"
-            />
-            <button
-              :disabled="!linkUrl || !linkText"
-              class="add-link-btn"
-              @click="addLink"
-            >
-              {{ i18n.addLinkButton }}
-            </button>
-          </fieldset>
-        </ClientOnly>
+            {{ i18n.addLinkButton }}
+          </button>
+        </fieldset>
       </form>
 
       <div class="badge-list">

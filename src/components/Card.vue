@@ -43,17 +43,14 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
           class="project-header"
         >
           <div class="header-left">
-            <!-- this <component> needs to be wrapped in <ClientOnly>, otherwise the build step fails -->
-            <ClientOnly>
-              <component
-                :id="headingId"
-                :is="headingLevel"
-                class="heading"
-              >
-                {{ header }}
-              </component>
-              <Star :id />
-            </ClientOnly>
+            <component
+              :id="headingId"
+              :is="headingLevel"
+              class="heading"
+            >
+              {{ header }}
+            </component>
+            <Star :id />
           </div>
           <p>
             <slot></slot>
@@ -64,13 +61,11 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
             v-if="isCustomLink"
             :link-id="id"
           />
-          <ClientOnly>
-            <img
-              :src="activeDragIcon"
-              alt="Drag card"
-              class="handle"
-            />
-          </ClientOnly>
+          <img
+            :src="activeDragIcon"
+            alt="Drag card"
+            class="handle"
+          />
         </div>
       </header>
       <div class="project-desc-wrapper">
