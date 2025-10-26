@@ -20,18 +20,6 @@ const websites: Website[] = [
     links: [{ text: 'Webseite', link: 'https://groupware.htwk-leipzig.de/' }],
   },
   {
-    id: 'nextcloud',
-    header: 'NextCloud',
-    body: '10GB online Cloudspeicher, von überall aus erreichbar. Ermöglicht auch die Zusammenarbeit in Echtzeit an denselben Dokumenten.',
-    links: [{ text: 'Webseite', link: 'https://cloud.imn.htwk-leipzig.de/' }],
-  },
-  {
-    id: 'gigamove',
-    header: 'GigaMove',
-    body: 'Filesharing Dienst für Datein bis zu 100GB.',
-    links: [{ text: 'Webseite', link: 'https://gigamove.rwth-aachen.de/de' }],
-  },
-  {
     id: 'studyportal',
     header: 'Studienportal',
     body: 'Portal zum Abrufen der Studienbescheinigung (Immatrikulationsbescheinigung), sowie Links zu weiteren relevanten Seiten wie Leistungsübersicht oder Prüfungsabmeldung.',

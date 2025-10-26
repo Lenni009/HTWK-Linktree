@@ -41,6 +41,10 @@ export const en = defineConfig({
               link: '/vpn',
             },
             {
+              text: 'Tools',
+              link: '/tools',
+            },
+            {
               text: 'University Groups',
               link: '/groups',
             },
