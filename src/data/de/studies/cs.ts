@@ -26,9 +26,7 @@ const cs: Website[] = [
   {
     id: 'sonarqube',
     header: 'SonarQube',
-    body: `Linter und Tool für statische Analyse. Wird vor allem für das Softwareprojekt genutzt, kann aber auch in privaten Projekten verwendet werden.
-
-    Nur aus dem Hochschulnetz oder per VPN erreichbar.`,
+    body: `Linter und Tool für statische Analyse. Wird vor allem für das Softwareprojekt genutzt, kann aber auch in privaten Projekten verwendet werden.`,
     links: [
       {
         text: 'Webseite',
