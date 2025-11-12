@@ -13,7 +13,7 @@ const vpn: Website[] = [
     body: `Technikverleih des Medienzentrums, z. B. Kameras, Mikrofone, Stative, etc.
 
     Es wird eine Belehrung benötigt, bevor etwas ausgeliehen werden darf.`,
-    links: [{ text: 'Website', link: 'https://mz-ausleihe.htwk-leipzig.de' }],
+    links: [{ text: 'Webseite', link: 'https://mz-ausleihe.htwk-leipzig.de' }],
   },
   {
     id: 'itszservice',
