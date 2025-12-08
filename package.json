@@ -9,14 +9,14 @@
   },
   "dependencies": {
     "@picocss/pico": "^2.1.1",
-    "@vueuse/core": "^14.0.0",
+    "@vueuse/core": "^14.1.0",
     "vitepress": "^1.6.4",
     "vue-draggable-plus": "^0.6.0"
   },
   "devDependencies": {
-    "@types/node": "^24.9.1",
-    "prettier": "^3.6.2",
-    "sass": "^1.93.2",
-    "vue-tsc": "^3.1.2"
+    "@types/node": "^24.10.1",
+    "prettier": "^3.7.4",
+    "sass": "^1.95.0",
+    "vue-tsc": "^3.1.7"
   }
 }
