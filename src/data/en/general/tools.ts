@@ -14,6 +14,12 @@ const tools: Website[] = [
     links: [{ text: 'Website', link: 'https://gigamove.rwth-aachen.de/en' }],
   },
   {
+    id: 'vaultwarden',
+    header: 'Vaultwarden',
+    body: 'Passwordmanager for individuals and groups.',
+    links: [{ text: 'Website', link: 'https://vault.fsr.imn.htwk-leipzig.de' }],
+  },
+  {
     id: 'arsnova',
     header: 'ARSnova',
     body: 'Audience response system for creating surveys, quizzes, and Q&A sections.',
