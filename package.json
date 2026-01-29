@@ -5,7 +5,10 @@
     "dev": "vitepress dev",
     "build": "vue-tsc && vitepress build",
     "preview": "vitepress preview",
-    "format": "prettier --write ."
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "lint:ci": "oxlint --deny-warnings"
   },
   "dependencies": {
     "@picocss/pico": "^2.1.1",
@@ -15,7 +18,8 @@
   },
   "devDependencies": {
     "@types/node": "^25.1.0",
-    "prettier": "^3.7.4",
+    "oxfmt": "^0.27.0",
+    "oxlint": "^1.42.0",
     "sass": "^1.97.3",
     "vue-tsc": "^3.2.4"
   }
