@@ -28,7 +28,7 @@ watch(isFavourite, (newVal) => {
 
 watch(state, (newState) => (isFavourite.value = newState.favourites.includes(props.id)));
 
-const hoverElement = useTemplateRef("hoverElement");
+const hoverElement = useTemplateRef('hoverElement');
 
 const isHovered = useElementHover(hoverElement);
 

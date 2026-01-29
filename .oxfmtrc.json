@@ -12,8 +12,5 @@
   "useTabs": false,
   "vueIndentScriptAndStyle": false,
   "singleAttributePerLine": true,
-  "ignorePatterns": [
-    "/.vitepress/dist",
-    "/.vitepress/cache"
-  ]
+  "ignorePatterns": ["/.vitepress/dist", "/.vitepress/cache", "/charts"]
 }
