@@ -26,6 +26,12 @@ const tools: Website[] = [
     links: [{ text: 'Website', link: 'https://chat.htwk-leipzig.de/' }],
   },
   {
+    id: 'bigbluebutton',
+    header: 'BigBlueButton',
+    body: 'Video conferencing system with built-in chat, whiteboard, and video recording features. All HTWK members can create conference rooms.',
+    links: [{ text: 'Webseite', link: 'https://bbb.htwk-leipzig.de/' }],
+  },
+  {
     id: 'arsnova',
     header: 'ARSnova',
     body: 'Audience response system for creating surveys, quizzes, and Q&A sections.',
