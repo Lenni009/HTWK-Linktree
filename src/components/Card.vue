@@ -52,15 +52,17 @@ const responsibility = computed(() => `${i18n.value.responsible}: ${props.respon
             >
               {{ header }}
             </component>
-            <Star :id />
-            <Badge
-              v-if="responsible"
-              :alt="responsibility"
-              :data-tooltip="responsibility"
-              class="responsibility-badge"
-              type="info"
-              >👤</Badge
-            >
+            <div class="icons-left">
+              <Star :id />
+              <Badge
+                v-if="responsible"
+                :alt="responsibility"
+                :data-tooltip="responsibility"
+                class="responsibility-badge"
+                type="info"
+                >👤</Badge
+              >
+            </div>
           </div>
           <p>
             <slot></slot>
@@ -107,6 +109,7 @@ const responsibility = computed(() => `${i18n.value.responsible}: ${props.respon
     .handle {
       cursor: grab;
       opacity: 0.8;
+      min-width: 1rem;
 
       &:active {
         cursor: grabbing;
@@ -126,8 +129,13 @@ const responsibility = computed(() => `${i18n.value.responsible}: ${props.respon
         align-items: center;
         gap: 0.5rem;
 
-        .responsibility-badge {
-          border: none;
+        .icons-left {
+          display: flex;
+          gap: 0.5rem;
+
+          .responsibility-badge {
+            border: none;
+          }
         }
       }
 
