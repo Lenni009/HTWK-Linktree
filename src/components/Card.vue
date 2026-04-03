@@ -1,12 +1,12 @@
 <script setup lang="ts">
+import { computed, onMounted, ref } from 'vue';
 import type { Card } from '@/types/card';
 import PicoStyle from './PicoStyle.vue';
-import { ref, onMounted, computed } from 'vue';
 import Star from './Star.vue';
+import TrashIcon from './TrashIcon.vue';
 import dragIndicatorBlack from '@/assets/drag-indicator-black.svg';
 import dragIndicatorWhite from '@/assets/drag-indicator-white.svg';
 import { useData } from 'vitepress';
-import TrashIcon from './TrashIcon.vue';
 
 const props = defineProps<Card & { reverseHeaderOnMobile?: boolean }>();
 
