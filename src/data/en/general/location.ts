@@ -9,6 +9,7 @@ const locations: Website[] = [
     Also contains information on contact people for specific rooms.
 
     Developed by students.`,
+    responsible: 'FSR IM',
     links: [
       {
         text: 'GitLab',

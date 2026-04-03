@@ -18,6 +18,7 @@ const mensa: Website[] = [
     body: `App to see the menu of the canteen in the Lipsius building. It also offers a system to share your seat with others and has AI-generated images and nutritional data.
 
     Developed by students.`,
+    responsible: 'FSR IM',
     links: [
       {
         text: 'GitHub',
