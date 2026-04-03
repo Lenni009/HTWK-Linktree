@@ -12,15 +12,15 @@
   },
   "dependencies": {
     "@picocss/pico": "^2.1.1",
-    "@vueuse/core": "^14.1.0",
+    "@vueuse/core": "^14.2.1",
     "vitepress": "^1.6.4",
     "vue-draggable-plus": "^0.6.1"
   },
   "devDependencies": {
-    "@types/node": "^25.1.0",
-    "oxfmt": "^0.27.0",
-    "oxlint": "^1.42.0",
-    "sass": "^1.97.3",
-    "vue-tsc": "^3.2.4"
+    "@types/node": "^25.5.2",
+    "oxfmt": "^0.43.0",
+    "oxlint": "^1.58.0",
+    "sass": "^1.99.0",
+    "vue-tsc": "^3.2.6"
   }
 }
