@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { useElementHover, useLocalStorage } from '@vueuse/core';
 import { computed, useTemplateRef } from 'vue';
+import { useElementHover, useLocalStorage } from '@vueuse/core';
+import type { Website } from '@/types/card';
 import trashCan from '@/assets/trash_red.svg';
 import trashCanFilled from '@/assets/trash_red_fill.svg';
-import type { Website } from '@/types/card';
 import { userKey } from '@/variables/localStorage';
 
 defineProps<{

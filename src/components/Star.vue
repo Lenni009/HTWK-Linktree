@@ -1,14 +1,14 @@
 <script setup lang="ts">
+import { computed, ref, useTemplateRef, watch } from 'vue';
 import { rawUserObj, userKey } from '@/variables/localStorage';
 import { useElementHover, useLocalStorage } from '@vueuse/core';
-import { useData } from 'vitepress';
-import { ref, computed, watch, useTemplateRef } from 'vue';
-import starYellow from '@/assets/star-yellow.svg';
-import starBlack from '@/assets/star-black.svg';
-import starWhite from '@/assets/star-white.svg';
-import starFilled from '@/assets/star-filled.svg';
-import { useI18n } from '@/composables/useI18n';
 import type { UserLocalStorage } from '@/types/localStorage';
+import starBlack from '@/assets/star-black.svg';
+import starFilled from '@/assets/star-filled.svg';
+import starWhite from '@/assets/star-white.svg';
+import starYellow from '@/assets/star-yellow.svg';
+import { useData } from 'vitepress';
+import { useI18n } from '@/composables/useI18n';
 
 const props = defineProps<{
   id: string;
@@ -26,7 +26,9 @@ watch(isFavourite, (newVal) => {
   }
 });
 
-watch(state, (newState) => (isFavourite.value = newState.favourites.includes(props.id)));
+watch(state, (newState) => {
+  isFavourite.value = newState.favourites.includes(props.id);
+});
 
 const hoverElement = useTemplateRef('hoverElement');
 

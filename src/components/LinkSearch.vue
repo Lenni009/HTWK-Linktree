@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import { useAllItems } from '@/composables/useAllItems';
-import { ref, computed } from 'vue';
-import CardList from './CardList.vue';
-import PicoStyle from './PicoStyle.vue';
-import { useLocalStorage } from '@vueuse/core';
+import { computed, ref } from 'vue';
 import { rawUserObj, userKey } from '@/variables/localStorage';
-import { mapIds } from '@/helpers/mapping';
-import type { Website } from '@/types/card';
+import CardList from './CardList.vue';
 import CustomLinkBtn from './CustomLinkBtn.vue';
-import { useI18n } from '@/composables/useI18n';
+import PicoStyle from './PicoStyle.vue';
 import type { UserLocalStorage } from '@/types/localStorage';
+import type { Website } from '@/types/card';
+import { mapIds } from '@/helpers/mapping';
+import { useAllItems } from '@/composables/useAllItems';
+import { useI18n } from '@/composables/useI18n';
+import { useLocalStorage } from '@vueuse/core';
 
 const userData = useLocalStorage<UserLocalStorage>(userKey, structuredClone(rawUserObj));
 
@@ -35,11 +35,11 @@ const otherLinks = computed(() =>
   )
 );
 
-function isItemSearched(websiteObj: Website, searchTerm: string) {
-  const lowerCaseSearchTerm = searchTerm.toLowerCase();
-  const headerHasSearchTerm = websiteObj.header.toLowerCase().includes(lowerCaseSearchTerm);
-  const bodyHasSearchTerm = websiteObj.body.toLowerCase().includes(lowerCaseSearchTerm);
-  return headerHasSearchTerm || bodyHasSearchTerm;
+function isItemSearched(websiteObj: Website, searchString: string) {
+  const lowerCaseSearchString = searchString.toLowerCase();
+  const headerHasSearchString = websiteObj.header.toLowerCase().includes(lowerCaseSearchString);
+  const bodyHasSearchString = websiteObj.body.toLowerCase().includes(lowerCaseSearchString);
+  return headerHasSearchString || bodyHasSearchString;
 }
 </script>
 

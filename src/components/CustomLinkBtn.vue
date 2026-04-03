@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { useI18n } from '@/composables/useI18n';
 import type { Link, Website } from '@/types/card';
-import type { UserLocalStorage } from '@/types/localStorage';
 import { idKey, rawUserObj, userKey } from '@/variables/localStorage';
-import { useLocalStorage, useBreakpoints } from '@vueuse/core';
 import { ref, useTemplateRef } from 'vue';
+import { useBreakpoints, useLocalStorage } from '@vueuse/core';
+import type { UserLocalStorage } from '@/types/localStorage';
+import { useI18n } from '@/composables/useI18n';
 
 const breakpoints = useBreakpoints({
   tablet: 600,

@@ -1,6 +1,6 @@
+import { computed } from 'vue';
 import { i18n } from '@/variables/i18n';
 import { useData } from 'vitepress';
-import { computed } from 'vue';
 
 export function useI18n() {
   const { lang } = useData();
