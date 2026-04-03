@@ -20,6 +20,12 @@ const tools: Website[] = [
     links: [{ text: 'Webseite', link: 'https://vault.fsr.imn.htwk-leipzig.de' }],
   },
   {
+    id: 'zulip',
+    header: 'Zulip',
+    body: 'Chatsystem mit allen HTWK Angehörigen.',
+    links: [{ text: 'Webseite', link: 'https://chat.htwk-leipzig.de/' }],
+  },
+  {
     id: 'arsnova',
     header: 'ARSnova',
     body: 'Audience Response System um Umfragen, Quizzes und Q&A Bereiche zu erstellen.',

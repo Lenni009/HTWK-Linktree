@@ -16,8 +16,14 @@ const tools: Website[] = [
   {
     id: 'vaultwarden',
     header: 'Vaultwarden',
-    body: 'Passwordmanager for individuals and groups.',
+    body: 'Password manager for individuals and groups.',
     links: [{ text: 'Website', link: 'https://vault.fsr.imn.htwk-leipzig.de' }],
+  },
+  {
+    id: 'zulip',
+    header: 'Zulip',
+    body: 'Chat app for all HTWK members.',
+    links: [{ text: 'Website', link: 'https://chat.htwk-leipzig.de/' }],
   },
   {
     id: 'arsnova',
