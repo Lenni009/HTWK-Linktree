@@ -2,6 +2,7 @@ export interface Card {
   header: string;
   body: string;
   id: string;
+  responsible?: string;
 }
 
 export interface Link {

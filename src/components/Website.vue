@@ -10,6 +10,7 @@ defineProps<Website>();
     :body
     :header
     :id
+    :responsible
   >
     <template v-for="(item, index) in links">
       <template v-if="index"> | </template>

@@ -66,8 +66,8 @@ function removeLink(link: Link) {
 <template>
   <div class="dialog-btn-wrapper">
     <button
+      :title="i18n.addLinkTitle"
       class="dialog-btn"
-      title="Add Link"
       @click="openModal"
     >
       +
@@ -80,7 +80,7 @@ function removeLink(link: Link) {
     <article>
       <header>
         <button
-          aria-label="Close"
+          :aria-label="i18n.closeModal"
           class="close"
           form="add-close-form"
         ></button>
@@ -159,7 +159,7 @@ function removeLink(link: Link) {
           class="secondary"
           @click="clearInputs"
         >
-          {{ i18n.cancelLinkButton }}
+          {{ i18n.cancelButton }}
         </button>
       </form>
     </article>
