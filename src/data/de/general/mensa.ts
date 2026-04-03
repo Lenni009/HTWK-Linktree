@@ -18,6 +18,7 @@ const mensa: Website[] = [
     body: `App um den Speiseplan der Mensa im Lipsius-Bau einzusehen. Sie bietet außerdem ein System um den Sitzplatz mit anderen zu teilen sowie KI-generierte Bilder und Nährstoffdaten.
 
     Wird von Studierenden entwickelt.`,
+    responsible: 'FSR IM',
     links: [
       {
         text: 'GitHub',

@@ -7,8 +7,11 @@ import TrashIcon from './TrashIcon.vue';
 import dragIndicatorBlack from '@/assets/drag-indicator-black.svg';
 import dragIndicatorWhite from '@/assets/drag-indicator-white.svg';
 import { useData } from 'vitepress';
+import { useI18n } from '@/composables/useI18n';
 
-const props = defineProps<Card & { reverseHeaderOnMobile?: boolean }>();
+const { i18n } = useI18n();
+
+const props = defineProps<Card>();
 
 const headingId = props.header.toLowerCase().replaceAll(' ', '-');
 
@@ -32,16 +35,15 @@ onMounted(() => {
 });
 
 const isCustomLink = computed(() => props.id.startsWith('custom-'));
+
+const responsibility = computed(() => `${i18n.value.responsible}: ${props.responsible}`);
 </script>
 
 <template>
   <PicoStyle>
     <article class="project-card">
       <header class="project-header-wrapper">
-        <div
-          :class="{ 'reverse-wrap': reverseHeaderOnMobile }"
-          class="project-header"
-        >
+        <div class="project-header">
           <div class="header-left">
             <component
               :id="headingId"
@@ -50,7 +52,17 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
             >
               {{ header }}
             </component>
-            <Star :id />
+            <div class="icons-left">
+              <Star :id />
+              <Badge
+                v-if="responsible"
+                :alt="responsibility"
+                :data-tooltip="responsibility"
+                class="responsibility-badge"
+                type="info"
+                >👤</Badge
+              >
+            </div>
           </div>
           <p>
             <slot></slot>
@@ -62,8 +74,8 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
             :link-id="id"
           />
           <img
+            :alt="i18n.dragHandleAlt"
             :src="activeDragIcon"
-            alt="Drag card"
             class="handle"
           />
         </div>
@@ -97,6 +109,7 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
     .handle {
       cursor: grab;
       opacity: 0.8;
+      min-width: 1rem;
 
       &:active {
         cursor: grabbing;
@@ -110,15 +123,20 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
       gap: 0 1rem;
       flex-grow: 1;
 
-      &.reverse-wrap {
-        flex-wrap: wrap-reverse;
-      }
-
       .header-left {
         display: flex;
         justify-content: center;
         align-items: center;
         gap: 0.5rem;
+
+        .icons-left {
+          display: flex;
+          gap: 0.5rem;
+
+          .responsibility-badge {
+            border: none;
+          }
+        }
       }
 
       .heading {

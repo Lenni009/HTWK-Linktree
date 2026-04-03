@@ -9,6 +9,7 @@ const schedule: Website[] = [
     Also offers a room occupancy plan and shows available rooms for a specified timeframe.
 
     Developed by students.`,
+    responsible: 'FSR IM',
     links: [
       {
         text: 'GitLab',

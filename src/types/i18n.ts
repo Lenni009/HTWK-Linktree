@@ -1,4 +1,6 @@
-export type LocData = Record<string, {
+export type LocData = Record<
+  string,
+  {
     favouritesHeader: string;
     customHeader: string;
     otherHeader: string;
@@ -7,10 +9,12 @@ export type LocData = Record<string, {
     noCustoms: string;
     addFav: string;
     removeFav: string;
+    addLinkTitle: string;
     addLinkHeader: string;
     addLinkButton: string;
     confirmLinkButton: string;
-    cancelLinkButton: string;
+    cancelButton: string;
+    closeModal: string;
     linkAddDisclaimer: {
       main: string;
       form: string;
@@ -19,4 +23,10 @@ export type LocData = Record<string, {
     linkBodyPlaceholder: string;
     linkTextPlaceholder: string;
     linkUrlPlaceholder: string;
-  }>;
+    deleteLinkTitle: string;
+    deleteLinkHeader: string;
+    deleteLinkConfirm: string;
+    responsible: string;
+    dragHandleAlt: string;
+  }
+>;

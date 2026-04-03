@@ -4,11 +4,14 @@ import { useElementHover, useLocalStorage } from '@vueuse/core';
 import type { Website } from '@/types/card';
 import trashCan from '@/assets/trash_red.svg';
 import trashCanFilled from '@/assets/trash_red_fill.svg';
+import { useI18n } from '@/composables/useI18n';
 import { userKey } from '@/variables/localStorage';
 
 defineProps<{
   linkId: string;
 }>();
+
+const { i18n } = useI18n();
 
 const hoverElement = useTemplateRef('hoverElement');
 
@@ -36,9 +39,9 @@ function removeSite(siteId: string) {
 
 <template>
   <button
+    :title="i18n.deleteLinkTitle"
     class="delete-btn"
     ref="hoverElement"
-    title="Delete"
     @click="openModal"
   >
     <img
@@ -54,19 +57,19 @@ function removeSite(siteId: string) {
     <article class="delete-confirm">
       <header>
         <button
-          aria-label="Close"
+          :aria-label="i18n.closeModal"
           class="close"
           form="confirm-delete-form"
         ></button>
-        <p class="font-weight-bold">Delete Link?</p>
+        <p class="font-weight-bold">{{ i18n.deleteLinkHeader }}?</p>
       </header>
       <form
         class="modal-buttons"
         id="confirm-delete-form"
         method="dialog"
       >
-        <button @click="removeSite(linkId)">Delete</button>
-        <button class="secondary">Cancel</button>
+        <button @click="removeSite(linkId)">{{ i18n.deleteLinkConfirm }}</button>
+        <button class="secondary">{{ i18n.cancelButton }}</button>
       </form>
     </article>
   </dialog>

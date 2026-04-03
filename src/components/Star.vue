@@ -70,6 +70,7 @@ button.star-wrapper {
   all: unset;
   align-self: baseline;
   cursor: pointer;
+  min-width: 1.5rem;
 
   &:focus-visible {
     outline: none;

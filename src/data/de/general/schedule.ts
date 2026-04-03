@@ -9,6 +9,7 @@ const schedule: Website[] = [
     Bietet außerdem einen Raumbelegungsplan und zeigt verfügbare Räume für einen bestimmten Zeitraum an.
 
     Wird von Studierenden entwickelt.`,
+    responsible: 'FSR IM',
     links: [
       {
         text: 'GitLab',
