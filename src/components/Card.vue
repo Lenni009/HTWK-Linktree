@@ -35,6 +35,8 @@ onMounted(() => {
 });
 
 const isCustomLink = computed(() => props.id.startsWith('custom-'));
+
+const responsibility = computed(() => `${i18n.value.responsible}: ${props.responsible}`);
 </script>
 
 <template>
@@ -53,10 +55,11 @@ const isCustomLink = computed(() => props.id.startsWith('custom-'));
             <Star :id />
             <Badge
               v-if="responsible"
-              :data-tooltip="`${i18n.responsible}: ${responsible}`"
+              :alt="responsibility"
+              :data-tooltip="responsibility"
               class="responsibility-badge"
               type="info"
-              >i</Badge
+              >👤</Badge
             >
           </div>
           <p>
