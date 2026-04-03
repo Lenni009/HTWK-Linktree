@@ -26,6 +26,12 @@ const tools: Website[] = [
     links: [{ text: 'Webseite', link: 'https://chat.htwk-leipzig.de/' }],
   },
   {
+    id: 'bigbluebutton',
+    header: 'BigBlueButton',
+    body: 'Videokonferenzsystem mit eingebautem Chat, Whiteboard und Videoaufzeichnungen. Alle HTWK Angehörigen können Konferenzräume erstellen.',
+    links: [{ text: 'Webseite', link: 'https://bbb.htwk-leipzig.de/' }],
+  },
+  {
     id: 'arsnova',
     header: 'ARSnova',
     body: 'Audience Response System um Umfragen, Quizzes und Q&A Bereiche zu erstellen.',
