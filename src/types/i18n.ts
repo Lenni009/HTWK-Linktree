@@ -1,5 +1,4 @@
-export interface LocData {
-  [lang: string]: {
+export type LocData = Record<string, {
     favouritesHeader: string;
     customHeader: string;
     otherHeader: string;
@@ -20,5 +19,4 @@ export interface LocData {
     linkBodyPlaceholder: string;
     linkTextPlaceholder: string;
     linkUrlPlaceholder: string;
-  };
-}
+  }>;

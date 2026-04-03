@@ -1,6 +1,10 @@
 import type { Website } from '@/types/card';
-import { useData } from 'vitepress';
 import { computed } from 'vue';
+import { useData } from 'vitepress';
+
+const validateDataFormat = (data: unknown): data is Website =>
+  // oxlint-disable-next-line no-implicit-coercion this is necessary for some reason
+  typeof data === 'object' && !!data && 'id' in data && 'header' in data && 'body' in data && 'links' in data;
 
 export function useAllItems() {
   const { lang } = useData();
@@ -12,9 +16,6 @@ export function useAllItems() {
     de: deData,
     en: enData,
   };
-
-  const validateDataFormat = (data: unknown): data is Website =>
-    typeof data === 'object' && !!data && 'id' in data && 'header' in data && 'body' in data && 'links' in data;
 
   const usedDataSet = computed(() => mappedData[lang.value]);
   const websiteArray = computed(() => {
