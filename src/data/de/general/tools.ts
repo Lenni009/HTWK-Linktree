@@ -20,6 +20,16 @@ const tools: Website[] = [
     links: [{ text: 'Webseite', link: 'https://vault.fsr.imn.htwk-leipzig.de' }],
   },
   {
+    id: 'qrcodegenerator',
+    header: 'QR-Code Generator',
+    body: 'A simple QR-code generator that can be used without signing up.',
+    responsible: 'Lennart Yaguboglu',
+    links: [
+      { text: 'GitLab', link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/qr-code-generator' },
+      { text: 'Website', link: 'https://qr.fsr.imn.htwk-leipzig.de' },
+    ],
+  },
+  {
     id: 'zulip',
     header: 'Zulip',
     body: 'Chatsystem mit allen HTWK Angehörigen.',

@@ -20,6 +20,16 @@ const tools: Website[] = [
     links: [{ text: 'Website', link: 'https://vault.fsr.imn.htwk-leipzig.de' }],
   },
   {
+    id: 'qrcodegenerator',
+    header: 'QR-Code Generator',
+    body: 'Ein einfacher QR-Code-Generator, der ohne Anmeldung genutzt werden kann.',
+    responsible: 'Lennart Yaguboglu',
+    links: [
+      { text: 'GitLab', link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/qr-code-generator' },
+      { text: 'Webseite', link: 'https://qr.fsr.imn.htwk-leipzig.de' },
+    ],
+  },
+  {
     id: 'zulip',
     header: 'Zulip',
     body: 'Chat app for all HTWK members.',
@@ -29,7 +39,7 @@ const tools: Website[] = [
     id: 'bigbluebutton',
     header: 'BigBlueButton',
     body: 'Video conferencing system with built-in chat, whiteboard, and video recording features. All HTWK members can create conference rooms.',
-    links: [{ text: 'Webseite', link: 'https://bbb.htwk-leipzig.de/' }],
+    links: [{ text: 'Website', link: 'https://bbb.htwk-leipzig.de/' }],
   },
   {
     id: 'arsnova',
