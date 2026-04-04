@@ -24,7 +24,9 @@ const mobileApps: Website[] = [
   {
     id: 'hozapp',
     header: 'HOZ - HTWK University Sports',
-    body: 'HTWK university sports app. You can find news on the topics of sports, education and health here, as well as tours through the city.',
+    body: `HTWK university sports app. You can find news on the topics of sports, education and health here, as well as tours through the city.
+
+    Developed by students.`,
     responsible: 'Prof. Ulf Schemmert',
     links: [
       {

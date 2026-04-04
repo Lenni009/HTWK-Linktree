@@ -22,7 +22,9 @@ const tools: Website[] = [
   {
     id: 'qrcodegenerator',
     header: 'QR-Code Generator',
-    body: 'Ein einfacher QR-Code-Generator, der ohne Anmeldung genutzt werden kann.',
+    body: `Ein einfacher QR-Code-Generator, der ohne Anmeldung genutzt werden kann.
+
+    Wird von Studierenden entwickelt.`,
     responsible: 'Lennart Yaguboglu',
     links: [
       { text: 'GitLab', link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/qr-code-generator' },

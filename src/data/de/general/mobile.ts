@@ -24,7 +24,9 @@ const mobileApps: Website[] = [
   {
     id: 'hozapp',
     header: 'HOZ - HTWK Hochschulsport',
-    body: 'Hochschulsport App der HTWK. Hier findest du Neuigkeiten aus den Bereichen Sport, Bildung und Gesundheit, sowie Touren durch die Stadt.',
+    body: `Hochschulsport App der HTWK. Hier findest du Neuigkeiten aus den Bereichen Sport, Bildung und Gesundheit, sowie Touren durch die Stadt.
+
+    Wird von Studierenden entwickelt.`,
     responsible: 'Prof. Ulf Schemmert',
     links: [
       {

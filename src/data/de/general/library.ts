@@ -12,7 +12,9 @@ const library: Website[] = [
     header: 'biblimap',
     body: `Teile deinen Sitzplatz mit anderen.
 
-    Für die Bibliothek der HTWK Leipzig sowie der Uni-Leipzig Bibliotheken Recht I und Recht II.`,
+    Für die Bibliothek der HTWK Leipzig sowie der Uni-Leipzig Bibliotheken Recht I und Recht II.
+
+    Wird von Studierenden entwickelt.`,
     responsible: 'Fabian Pohl',
     links: [
       { text: 'GitHub', link: 'https://github.com/MineErich/biblimap' },
