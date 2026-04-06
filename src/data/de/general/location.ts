@@ -9,7 +9,7 @@ const locations: Website[] = [
     Beinhaltet außerdem Infos zu Kontaktpersonen für bestimmte Räume.
 
     Wird von Studierenden entwickelt.`,
-    responsible: 'FSR IM',
+    responsible: 'Benedikt Beigang',
     links: [
       {
         text: 'GitLab',
