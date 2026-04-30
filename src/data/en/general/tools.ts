@@ -22,8 +22,8 @@ const tools: Website[] = [
   {
     id: 'overleaf',
     header: 'Overleaf',
-    body: 'Online LaTeX editor, realtime collaboration, version control, etc.',
-    links: [{ text: 'Webseite', link: 'https://overleaf.fsr.imn.htwk-leipzig.de' }],
+    body: 'Online LaTeX editor with realtime collaboration, version control, etc.',
+    links: [{ text: 'Website', link: 'https://overleaf.fsr.imn.htwk-leipzig.de' }],
   },
   {
     id: 'qrcodegenerator',
