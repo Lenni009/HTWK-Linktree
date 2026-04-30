@@ -20,6 +20,12 @@ const tools: Website[] = [
     links: [{ text: 'Webseite', link: 'https://vault.fsr.imn.htwk-leipzig.de' }],
   },
   {
+    id: 'overleaf',
+    header: 'Overleaf',
+    body: 'Online LaTeX Editor, echtzeit Zusammenarbeit, Versionskontrolle, etc.',
+    links: [{ text: 'Webseite', link: 'https://overleaf.fsr.imn.htwk-leipzig.de' }],
+  },
+  {
     id: 'qrcodegenerator',
     header: 'QR-Code Generator',
     body: `Ein einfacher QR-Code-Generator, der ohne Anmeldung genutzt werden kann.
