@@ -22,7 +22,7 @@ const tools: Website[] = [
   {
     id: 'overleaf',
     header: 'Overleaf',
-    body: 'Online-LaTeX-Editor mit Echtzeit-Zusammenarbeit, Versionskontrolle, etc.',
+    body: 'Online-LaTeX-Editor.',
     links: [{ text: 'Webseite', link: 'https://overleaf.fsr.imn.htwk-leipzig.de' }],
   },
   {
