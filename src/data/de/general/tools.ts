@@ -43,7 +43,7 @@ const tools: Website[] = [
     body: `Hosting für statische Webseiten.
 
     Wird von Studierenden entwickelt.`,
-    responsible: "Lennart Yaguboglu",
+    responsible: 'Lennart Yaguboglu',
     links: [
       { text: 'GitLab', link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/pages' },
       { text: 'Dokumentation', link: 'https://pages.fsr.imn.htwk-leipzig.de/' },
