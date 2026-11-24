@@ -38,6 +38,16 @@ const tools: Website[] = [
     ],
   },
   {
+    id: 'pages',
+    header: 'Pages',
+    body: 'Hosting for static websites.',
+    links: [
+      { text: 'GitLab', link: 'https://gitlab.dit.htwk-leipzig.de/htwk-software/pages' },
+      { text: 'Documentation', link: 'https://pages.fsr.imn.htwk-leipzig.de/' },
+      { text: 'Dashboard', link: 'https://dashboard.pages.fsr.imn.htwk-leipzig.de/' },
+    ],
+  },
+  {
     id: 'zulip',
     header: 'Zulip',
     body: 'Chat app for all HTWK members.',
