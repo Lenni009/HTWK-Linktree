@@ -39,7 +39,7 @@ const tools: Website[] = [
   },
   {
     id: 'pages',
-    header: 'Pages',
+    header: 'HTWK Pages',
     body: `Hosting für statische Webseiten.
 
     Wird von Studierenden entwickelt.`,
